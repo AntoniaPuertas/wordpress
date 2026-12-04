@@ -27,9 +27,16 @@ Cada lección tiene tres materiales:
 | 3 | [Instalación y primer recorrido por el escritorio](lecciones/03-instalacion-y-escritorio/) | [Presentación](lecciones/03-instalacion-y-escritorio/presentacion.pdf) · [Chuleta](lecciones/03-instalacion-y-escritorio/chuleta.pdf) |
 | 4 | [Ajustes básicos, usuarios y roles](lecciones/04-ajustes-usuarios-y-roles/) | [Presentación](lecciones/04-ajustes-usuarios-y-roles/presentacion.pdf) · [Chuleta](lecciones/04-ajustes-usuarios-y-roles/chuleta.pdf) |
 
+### Bloque 2 · Crear contenido
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 5 | [Entradas y páginas; categorías y etiquetas](lecciones/05-entradas-paginas-y-taxonomias/) | [Presentación](lecciones/05-entradas-paginas-y-taxonomias/presentacion.pdf) · [Chuleta](lecciones/05-entradas-paginas-y-taxonomias/chuleta.pdf) |
+
+Lecciones 6 a 8, próximamente.
+
 ### Próximamente
 
-- **Bloque 2 · Crear contenido** (lecciones 5 a 8)
 - **Bloque 3 · Diseñar sin código** (lecciones 9 a 11)
 - **Bloque 4 · Administración** (lecciones 12 a 15)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 16 a 20)

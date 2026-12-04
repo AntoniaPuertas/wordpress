@@ -5,5 +5,6 @@ Un *blueprint* es un archivo `.json` que le dice a WordPress Playground cómo pr
 | Sitio | Para qué | Abrir |
 | --- | --- | --- |
 | [curso-base.json](curso-base.json) | WordPress en español, con la sesión iniciada en el escritorio. Sirve para las lecciones 1 a 4. | [Abrir en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/curso-base.json) |
+| [leccion-05.json](leccion-05.json) | La *Biblioteca del barrio* al terminar la lección 4: título, zona horaria, enlaces permanentes y los usuarios «laura» y «pablo». Punto de partida de la lección 5. | [Abrir en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-05.json) |
 
 Recuerda: Playground guarda el sitio solo en tu navegador. Para conservarlo, usa **Export › Download as .zip** (lección 2).

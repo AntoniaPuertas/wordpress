@@ -1,0 +1,26 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: sitio de la lección 5",
+		"description": "La Biblioteca del barrio tal como queda al terminar la lección 4: título, zona horaria de Madrid, enlaces con el nombre de la entrada y los usuarios laura (Editor) y pablo (Colaborador).",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/wp-admin/edit.php",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nupdate_option('blogname', 'Biblioteca del barrio');\nupdate_option('blogdescription', 'Libros, actividades y encuentros cerca de casa');\nupdate_option('timezone_string', 'Europe/Madrid');\nupdate_option('permalink_structure', '/%postname%/');\nwp_update_post(array('ID' => 1, 'post_title' => '¡Hola, mundo!', 'post_name' => 'hola-mundo'));\nwp_update_post(array('ID' => 2, 'post_title' => 'Página de ejemplo', 'post_name' => 'pagina-ejemplo'));\nwp_update_post(array('ID' => 3, 'post_title' => 'Política de privacidad', 'post_name' => 'politica-privacidad'));\nforeach (array('laura' => 'editor', 'pablo' => 'contributor') as $login => $role) {\n\tif (!username_exists($login)) {\n\t\twp_insert_user(array('user_login' => $login, 'user_email' => $login . '@example.com', 'user_pass' => wp_generate_password(), 'role' => $role));\n\t}\n}\nflush_rewrite_rules();\n"
+		}
+	]
+}
