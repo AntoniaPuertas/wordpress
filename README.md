@@ -32,6 +32,7 @@ Cada lección tiene tres materiales:
 | N.º | Lección | Materiales |
 | --- | --- | --- |
 | 5 | [Entradas y páginas; categorías y etiquetas](lecciones/05-entradas-paginas-y-taxonomias/) | [Presentación](lecciones/05-entradas-paginas-y-taxonomias/presentacion.pdf) · [Chuleta](lecciones/05-entradas-paginas-y-taxonomias/chuleta.pdf) |
+| 6 | [El editor de bloques: bloques, patrones y bloques sincronizados](lecciones/06-editor-de-bloques/) | [Presentación](lecciones/06-editor-de-bloques/presentacion.pdf) · [Chuleta](lecciones/06-editor-de-bloques/chuleta.pdf) |
 
 Lecciones 6 a 8, próximamente.
 
