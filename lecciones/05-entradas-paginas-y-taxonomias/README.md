@@ -186,6 +186,54 @@ Seguimos con la web de la *Biblioteca del barrio* de la lección 4. Tardarás un
 - [ ] Vuelve a *Entradas* y comprueba los filtros: 1 programada y 1 borrador.
 - [ ] Visita el sitio y abre `/category/noticias/` y `/servicios/prestamo-de-libros/`.
 
+### Último paso: prepara el borrador de la lección 6
+
+En la lección 6 aprenderás a trabajar con bloques sobre una entrada ya escrita. Déjala preparada ahora; no hace falta entender todavía el código, solo copiarlo.
+
+1. Ve a **Entradas › Añadir entrada** y escribe el título «Programa de actividades de enero».
+2. Abre **Opciones** (⋮, arriba a la derecha) y elige **Editor de código** (o pulsa Ctrl + Mayús + Alt + M).
+3. Copia el código de abajo y pégalo en el recuadro grande, *Empieza a escribir texto o HTML*.
+4. Pulsa **Salir del editor de código**: verás un encabezado, un párrafo, una lista, una cita y un botón «Inscríbete».
+5. En la pestaña **Entrada**, marca la categoría *Actividades* y pulsa **Guardar como borrador**. No la publiques.
+
+```html
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Actividades de enero</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Club de lectura: jueves 8 a las 18:30</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Cuentacuentos: sábado 17 a las 11:00</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Taller de escritura: martes 27 a las 19:00</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Todas las actividades son gratuitas para las personas socias.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button">Inscríbete</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+```
+
+> Lo que ves en el código son los **bloques** de la entrada: cada pareja `<!-- wp:... -->` y `<!-- /wp:... -->` marca dónde empieza y acaba uno. Lo estudiaremos en la lección 6.
+
 ## 8. Ejercicio
 
 La biblioteca te pasa esta lista de contenidos. Decide si cada uno es **entrada** o **página** y, si es entrada, qué categoría y qué etiquetas le pondrías:

@@ -18,7 +18,7 @@ Al terminar esta lección sabrás maquetar una entrada o una página con bloques
 
 ## 1. Qué es un bloque
 
-En el editor de WordPress todo el contenido está hecho de **bloques**: cada párrafo, título, lista, imagen o botón es una pieza que puedes mover, cambiar o borrar por separado. Abre el borrador *Programa de actividades de enero* (lección 5) y haz clic en el párrafo.
+En el editor de WordPress todo el contenido está hecho de **bloques**: cada párrafo, título, lista, imagen o botón es una pieza que puedes mover, cambiar o borrar por separado. Abre el borrador *Programa de actividades de enero* (lo preparaste en el último paso de la práctica de la lección 5) y haz clic en el párrafo.
 
 1. **Barra de herramientas del bloque:** aparece encima del bloque seleccionado. Cambia el tipo, lo mueve (flechas o arrastrando los puntos), da formato al texto y abre más opciones (⋮).
 2. **El bloque seleccionado:** tiene un borde fino. Lo que escribas va dentro de él.
@@ -136,7 +136,7 @@ Todos tus patrones están en **Apariencia › Editor › Patrones › Mis patron
 
 ## 6. Práctica guiada
 
-Trabaja sobre el borrador *Programa de actividades de enero*. Si usas Playground, abre el [sitio de práctica](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-06.json): ya trae la entrada preparada.
+Trabaja sobre el borrador *Programa de actividades de enero*, que preparaste al final de la lección 5. Si usas Playground y empiezas de cero, abre el [sitio de práctica](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-06.json): ya trae la entrada preparada.
 
 1. **Añade una tabla con la barra inclinada.** Haz clic al final del párrafo de introducción, pulsa Intro para crear un bloque vacío y escribe `/tabla`. Elige 3 columnas y 4 filas. Rellena la cabecera con *Actividad*, *Día* y *Hora*, y una fila por cada actividad de la lista.
 2. **Dale estilo a la tabla.** Con la tabla seleccionada, en la pestaña **Bloque** elige el estilo **Franjas** y activa **Sección de cabecera**.
