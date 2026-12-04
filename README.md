@@ -1,0 +1,54 @@
+# Tutorial de WordPress: de cero a temas y plugins
+
+Curso en español para aprender WordPress desde el principio: primero a usarlo y, al final, a crear tus propios temas (plantillas) y plugins.
+
+Cada lección tiene tres materiales:
+
+- **Lección escrita**: el texto completo, con capturas reales de WordPress anotadas con números rojos que coinciden con los pasos.
+- **Presentación (PDF)**: las diapositivas que se usan en clase.
+- **Chuleta (PDF)**: un resumen de una página A4 para imprimir.
+
+**Versión de referencia:** WordPress 7.1 (capturas tomadas en WordPress 7.1.5, en diciembre de 2026).
+
+## Cómo seguir el curso
+
+1. Abre la carpeta de la lección en [`lecciones/`](lecciones/): GitHub muestra la lección escrita directamente.
+2. Haz la práctica guiada en tu sitio de pruebas. No hace falta instalar nada: usa [WordPress Playground en español](https://playground.wordpress.net/?language=es_ES) o el sitio preparado de la carpeta [`playground/`](playground/).
+3. Repasa con la chuleta y la autoevaluación del final de cada lección.
+
+## Índice
+
+### Bloque 1 · Fundamentos
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 1 | [Qué es WordPress](lecciones/01-que-es-wordpress/) | [Presentación](lecciones/01-que-es-wordpress/presentacion.pdf) · [Chuleta](lecciones/01-que-es-wordpress/chuleta.pdf) |
+| 2 | [Entornos de trabajo](lecciones/02-entornos-de-trabajo/) | [Presentación](lecciones/02-entornos-de-trabajo/presentacion.pdf) · [Chuleta](lecciones/02-entornos-de-trabajo/chuleta.pdf) |
+| 3 | [Instalación y primer recorrido por el escritorio](lecciones/03-instalacion-y-escritorio/) | [Presentación](lecciones/03-instalacion-y-escritorio/presentacion.pdf) · [Chuleta](lecciones/03-instalacion-y-escritorio/chuleta.pdf) |
+| 4 | [Ajustes básicos, usuarios y roles](lecciones/04-ajustes-usuarios-y-roles/) | [Presentación](lecciones/04-ajustes-usuarios-y-roles/presentacion.pdf) · [Chuleta](lecciones/04-ajustes-usuarios-y-roles/chuleta.pdf) |
+
+### Próximamente
+
+- **Bloque 2 · Crear contenido** (lecciones 5 a 8)
+- **Bloque 3 · Diseñar sin código** (lecciones 9 a 11)
+- **Bloque 4 · Administración** (lecciones 12 a 15)
+- **Bloque 5 · Fundamentos para desarrollar** (lecciones 16 a 20)
+- **Bloque 6 · Crear plantillas (temas)** (lecciones 21 a 26)
+- **Bloque 7 · Crear plugins** (lecciones 27 a 35)
+
+El temario completo está en [guion.md](guion.md).
+
+## Estructura del repositorio
+
+```
+├── README.md          este índice
+├── guion.md           temario completo
+├── LICENSE.md         licencias del contenido y del código
+├── lecciones/         una carpeta por lección: README.md, presentacion.pdf, chuleta.pdf e img/
+├── codigo/            el tema y el plugin que se construyen en los bloques 6 y 7
+└── playground/        sitios de práctica preparados para WordPress Playground
+```
+
+## Licencia
+
+Los textos, las capturas y los PDF se publican con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es); el código, con licencia GPL v2 o posterior. Detalles en [LICENSE.md](LICENSE.md).

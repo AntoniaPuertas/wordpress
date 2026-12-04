@@ -1,0 +1,22 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: sitio de práctica",
+		"description": "WordPress en español con la sesión iniciada, listo para las prácticas del bloque 1.",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/wp-admin/",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		}
+	]
+}
