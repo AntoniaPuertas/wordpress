@@ -44,9 +44,15 @@ Cada lección tiene tres materiales:
 | 10 | [El editor del sitio: plantillas, partes de plantilla y estilos globales](lecciones/10-editor-del-sitio/) | [Presentación](lecciones/10-editor-del-sitio/presentacion.pdf) · [Chuleta](lecciones/10-editor-del-sitio/chuleta.pdf) |
 | 11 | [Proyecto: una web completa con patrones](lecciones/11-proyecto-web-con-patrones/) | [Presentación](lecciones/11-proyecto-web-con-patrones/presentacion.pdf) · [Chuleta](lecciones/11-proyecto-web-con-patrones/chuleta.pdf) |
 
+### Bloque 4 · Administración
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 12 | [Plugins esenciales y cómo elegirlos](lecciones/12-plugins-esenciales/) | [Presentación](lecciones/12-plugins-esenciales/presentacion.pdf) · [Chuleta](lecciones/12-plugins-esenciales/chuleta.pdf) |
+
 ### Próximamente
 
-- **Bloque 4 · Administración** (lecciones 12 a 16, con una lección sobre Elementor)
+- **Bloque 4 · Administración** (lecciones 13 a 16, con una lección sobre Elementor)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
