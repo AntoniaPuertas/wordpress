@@ -41,10 +41,11 @@ Cada lección tiene tres materiales:
 | N.º | Lección | Materiales |
 | --- | --- | --- |
 | 9 | [Temas de bloques y temas clásicos; cómo instalar temas](lecciones/09-temas-bloques-y-clasicos/) | [Presentación](lecciones/09-temas-bloques-y-clasicos/presentacion.pdf) · [Chuleta](lecciones/09-temas-bloques-y-clasicos/chuleta.pdf) |
+| 10 | [El editor del sitio: plantillas, partes de plantilla y estilos globales](lecciones/10-editor-del-sitio/) | [Presentación](lecciones/10-editor-del-sitio/presentacion.pdf) · [Chuleta](lecciones/10-editor-del-sitio/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 3 · Diseñar sin código** (lecciones 10 y 11)
+- **Bloque 3 · Diseñar sin código** (lección 11)
 - **Bloque 4 · Administración** (lecciones 12 a 15)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 16 a 20)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 21 a 26)
