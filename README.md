@@ -36,9 +36,15 @@ Cada lección tiene tres materiales:
 | 7 | [Biblioteca de medios](lecciones/07-biblioteca-de-medios/) | [Presentación](lecciones/07-biblioteca-de-medios/presentacion.pdf) · [Chuleta](lecciones/07-biblioteca-de-medios/chuleta.pdf) |
 | 8 | [Menús, navegación y comentarios](lecciones/08-menus-navegacion-y-comentarios/) | [Presentación](lecciones/08-menus-navegacion-y-comentarios/presentacion.pdf) · [Chuleta](lecciones/08-menus-navegacion-y-comentarios/chuleta.pdf) |
 
+### Bloque 3 · Diseñar sin código
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 9 | [Temas de bloques y temas clásicos; cómo instalar temas](lecciones/09-temas-bloques-y-clasicos/) | [Presentación](lecciones/09-temas-bloques-y-clasicos/presentacion.pdf) · [Chuleta](lecciones/09-temas-bloques-y-clasicos/chuleta.pdf) |
+
 ### Próximamente
 
-- **Bloque 3 · Diseñar sin código** (lecciones 9 a 11)
+- **Bloque 3 · Diseñar sin código** (lecciones 10 y 11)
 - **Bloque 4 · Administración** (lecciones 12 a 15)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 16 a 20)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 21 a 26)
