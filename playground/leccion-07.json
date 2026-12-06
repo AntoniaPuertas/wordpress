@@ -1,0 +1,62 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: sitio de la lección 7",
+		"description": "La Biblioteca del barrio al terminar la lección 6 (tabla en el programa de enero y patrón sincronizado «Aviso para socios»), con tres imágenes y un PDF en la biblioteca de medios.",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/wp-admin/upload.php",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "mkdir",
+			"path": "/tmp/medios"
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/fachada-biblioteca.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/fachada-biblioteca.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/club-de-lectura.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/club-de-lectura.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/cuentacuentos.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/cuentacuentos.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/programa-enero.pdf",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/programa-enero.pdf"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nupdate_option('blogname', 'Biblioteca del barrio');\nupdate_option('blogdescription', 'Libros, actividades y encuentros cerca de casa');\nupdate_option('timezone_string', 'Europe/Madrid');\nupdate_option('permalink_structure', '/%postname%/');\nwp_update_post(array('ID' => 1, 'post_title' => '¡Hola, mundo!', 'post_name' => 'hola-mundo'));\nwp_update_post(array('ID' => 2, 'post_title' => 'Página de ejemplo', 'post_name' => 'pagina-ejemplo'));\nwp_update_post(array('ID' => 3, 'post_title' => 'Política de privacidad', 'post_name' => 'politica-privacidad'));\nwp_update_term(1, 'category', array('name' => 'General', 'slug' => 'general'));\nforeach (array('laura' => 'editor', 'pablo' => 'contributor') as $login => $role) {\n\tif (!username_exists($login)) {\n\t\twp_insert_user(array('user_login' => $login, 'user_email' => $login . '@example.com', 'user_pass' => wp_generate_password(), 'role' => $role));\n\t}\n}\nfunction biblio_cat($name, $parent = 0) {\n\t$term = wp_insert_term($name, 'category', array('parent' => $parent));\n\treturn is_wp_error($term) ? 0 : $term['term_id'];\n}\n$noticias = biblio_cat('Noticias');\n$actividades = biblio_cat('Actividades');\n$club = biblio_cat('Club de lectura', $actividades);\n$talleres = biblio_cat('Talleres infantiles', $actividades);\n$resenas = biblio_cat('Reseñas');\nfunction biblio_post($title, $status, $date, $args = array()) {\n\treturn wp_insert_post(array_merge(array(\n\t\t'post_title' => $title, 'post_status' => $status, 'post_date' => $date, 'post_author' => 1,\n\t\t'post_content' => '<!-- wp:paragraph --><p>' . $title . '.</p><!-- /wp:paragraph -->',\n\t), $args));\n}\nbiblio_post('Nuevo horario de invierno', 'publish', '2026-12-01 10:00:00', array('post_category' => array($noticias), 'tags_input' => array('horarios')));\nbiblio_post('El club de lectura vuelve en enero', 'publish', '2026-12-02 12:00:00', array('post_category' => array($club), 'tags_input' => array('novela')));\nbiblio_post('Reseña: cinco novelas para el invierno', 'draft', '2026-12-04 09:00:00', array('post_category' => array($resenas), 'tags_input' => array('novela', 'recomendaciones')));\nbiblio_post('Taller de cuentacuentos para peques', 'future', '2026-12-20 11:00:00', array('post_category' => array($talleres), 'tags_input' => array('infantil')));\nbiblio_post('Programa de actividades de enero', 'draft', '2026-12-04 12:00:00', array('post_category' => array($actividades), 'post_content' => '<!-- wp:heading --><h2 class=\"wp-block-heading\">Actividades de enero</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p><!-- /wp:paragraph --><!-- wp:list --><ul class=\"wp-block-list\"><!-- wp:list-item --><li>Club de lectura: jueves 8 a las 18:30</li><!-- /wp:list-item --><!-- wp:list-item --><li>Cuentacuentos: sábado 17 a las 11:00</li><!-- /wp:list-item --><!-- wp:list-item --><li>Taller de escritura: martes 27 a las 19:00</li><!-- /wp:list-item --></ul><!-- /wp:list --><!-- wp:quote --><blockquote class=\"wp-block-quote\"><!-- wp:paragraph --><p>Todas las actividades son gratuitas para las personas socias.</p><!-- /wp:paragraph --></blockquote><!-- /wp:quote --><!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\">Inscríbete</a></div><!-- /wp:button --></div><!-- /wp:buttons -->'));\nbiblio_post('Quiénes somos', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 1));\n$servicios = biblio_post('Servicios', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 2));\nbiblio_post('Préstamo de libros', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'post_parent' => $servicios, 'menu_order' => 1));\nbiblio_post('Wifi y ordenadores', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'post_parent' => $servicios, 'menu_order' => 2));\nbiblio_post('Contacto', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 3));\n\n// Estado al terminar la lección 6: tabla en el programa y patrón sincronizado.\n$programa = current(get_posts(array('title' => 'Programa de actividades de enero', 'post_status' => 'draft', 'numberposts' => 1)));\n$aviso = wp_insert_post(array(\n\t'post_type' => 'wp_block', 'post_status' => 'publish', 'post_title' => 'Aviso para socios', 'post_author' => 1,\n\t'post_content' => '<!-- wp:quote --><blockquote class=\"wp-block-quote\"><!-- wp:paragraph --><p>Todas las actividades son gratuitas para socios y socias.</p><!-- /wp:paragraph --></blockquote><!-- /wp:quote -->',\n));\nif ($programa) {\n\twp_update_post(array('ID' => $programa->ID, 'post_content' => '<!-- wp:heading --><h2 class=\"wp-block-heading\">Actividades de enero</h2><!-- /wp:heading --><!-- wp:table {\"hasFixedLayout\":false,\"className\":\"is-style-stripes\"} --><figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Actividad</th><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Club de lectura</td><td>Jueves 8</td><td>18:30</td></tr><tr><td>Cuentacuentos</td><td>Sábado 17</td><td>11:00</td></tr><tr><td>Taller de escritura</td><td>Martes 27</td><td>19:00</td></tr></tbody></table></figure><!-- /wp:table --><!-- wp:paragraph --><p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p><!-- /wp:paragraph --><!-- wp:block {\"ref\":' . $aviso . '} /-->'));\n}\n// Medios de ejemplo de la lección 7.\nrequire_once ABSPATH . 'wp-admin/includes/image.php';\nrequire_once ABSPATH . 'wp-admin/includes/file.php';\nrequire_once ABSPATH . 'wp-admin/includes/media.php';\nfunction biblio_medio($file, $title, $alt) {\n\t$tmp = wp_tempnam($file);\n\tcopy('/tmp/medios/' . $file, $tmp);\n\t$id = media_handle_sideload(array('name' => $file, 'tmp_name' => $tmp), 0, $title, array('post_author' => 1));\n\tif (!is_wp_error($id) && $alt) {\n\t\tupdate_post_meta($id, '_wp_attachment_image_alt', $alt);\n\t}\n\treturn $id;\n}\nbiblio_medio('fachada-biblioteca.jpg', 'Fachada de la biblioteca', 'Fachada de la Biblioteca del barrio con la puerta de entrada y dos árboles');\nbiblio_medio('club-de-lectura.jpg', 'Club de lectura', '');\nbiblio_medio('cuentacuentos.jpg', 'Cuentacuentos', '');\nbiblio_medio('programa-enero.pdf', 'Programa de actividades de enero', '');\nflush_rewrite_rules();\n"
+		}
+	]
+}
