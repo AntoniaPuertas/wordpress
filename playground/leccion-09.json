@@ -22,6 +22,17 @@
 			"step": "installTheme",
 			"themeData": {
 				"resource": "wordpress.org/themes",
+				"slug": "twentytwentyfive"
+			},
+			"ifAlreadyInstalled": "overwrite",
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "wordpress.org/themes",
 				"slug": "twentytwentyone"
 			},
 			"options": {
