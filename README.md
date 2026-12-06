@@ -42,10 +42,10 @@ Cada lección tiene tres materiales:
 | --- | --- | --- |
 | 9 | [Temas de bloques y temas clásicos; cómo instalar temas](lecciones/09-temas-bloques-y-clasicos/) | [Presentación](lecciones/09-temas-bloques-y-clasicos/presentacion.pdf) · [Chuleta](lecciones/09-temas-bloques-y-clasicos/chuleta.pdf) |
 | 10 | [El editor del sitio: plantillas, partes de plantilla y estilos globales](lecciones/10-editor-del-sitio/) | [Presentación](lecciones/10-editor-del-sitio/presentacion.pdf) · [Chuleta](lecciones/10-editor-del-sitio/chuleta.pdf) |
+| 11 | [Proyecto: una web completa con patrones](lecciones/11-proyecto-web-con-patrones/) | [Presentación](lecciones/11-proyecto-web-con-patrones/presentacion.pdf) · [Chuleta](lecciones/11-proyecto-web-con-patrones/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 3 · Diseñar sin código** (lección 11)
 - **Bloque 4 · Administración** (lecciones 12 a 16, con una lección sobre Elementor)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
