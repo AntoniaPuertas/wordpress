@@ -237,7 +237,7 @@ Cada vez que subes una imagen, WordPress genera copias en los tamaños que indic
 
 Además de estos tres, WordPress crea otros dos tamaños intermedios (768 px y 1536 px de ancho) y el tema puede añadir los suyos. Así, el navegador de cada visitante descarga la copia más pequeña que le sirva, gracias al atributo `srcset` que WordPress añade solo.
 
-> Si cambias estos valores, solo afectan a las imágenes que subas a partir de ese momento. Para regenerar las antiguas hace falta un plugin (por ejemplo, Regenerate Thumbnails) o WP-CLI, que verás en la lección 20.
+> Si cambias estos valores, solo afectan a las imágenes que subas a partir de ese momento. Para regenerar las antiguas hace falta un plugin (por ejemplo, Regenerate Thumbnails) o WP-CLI, que verás en la lección 21.
 
 Una foto de 1600 × 1067 px como `club-de-lectura.jpg` acaba guardada así:
 

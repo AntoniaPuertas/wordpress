@@ -57,7 +57,7 @@ Una **plantilla** es el molde con el que WordPress muestra un tipo de contenido.
 | Una búsqueda | Resultados de búsqueda | Índice |
 | Una dirección que no existe | Página 404 | Índice |
 
-Esta forma de elegir la plantilla más específica se llama **jerarquía de plantillas**; la verás en detalle en la lección 17.
+Esta forma de elegir la plantilla más específica se llama **jerarquía de plantillas**; la verás en detalle en la lección 18.
 
 ## 3. Editar una plantilla
 

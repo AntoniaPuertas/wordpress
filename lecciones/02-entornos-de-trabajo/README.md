@@ -26,7 +26,7 @@ Un entorno local tiene tres ventajas: es gratis, no necesita internet para la ma
 | WordPress Playground | WordPress dentro del navegador | Nada | En el navegador, o exportando un .zip | Bloques 1 a 4: practicar |
 | WordPress Studio | Programa gratuito de Automattic | Sí (Windows, macOS, Linux) | En tu ordenador | Bloques 5 a 7: crear temas y plugins |
 | LocalWP | Programa gratuito de WP Engine | Sí (Windows, macOS, Linux) | En tu ordenador | Alternativa a Studio |
-| Hosting | Servidor en internet | El hosting lo prepara | En el servidor | Publicar (lección 15) |
+| Hosting | Servidor en internet | El hosting lo prepara | En el servidor | Publicar (lección 16) |
 
 En todos ellos funciona el mismo WordPress: lo que aprendas en uno te sirve en los demás.
 
@@ -140,7 +140,7 @@ En [localwp.com](https://localwp.com/) encontrarás el botón de descarga (1). S
 | Probar una versión distinta de WordPress o PHP | WordPress Playground (Site Settings) |
 | Guardar proyectos largos en tu ordenador | WordPress Studio o LocalWP |
 | Crear temas y plugins (bloques 5 a 7) | WordPress Studio o LocalWP |
-| Publicar el sitio para todo el mundo | Un hosting (lección 15) |
+| Publicar el sitio para todo el mundo | Un hosting (lección 16) |
 
 ## 6. Práctica guiada
 

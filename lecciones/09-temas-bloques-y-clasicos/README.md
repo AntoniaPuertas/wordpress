@@ -220,7 +220,7 @@ Antes de instalar un tema, comprueba en su ficha de WordPress.org:
 | Accesibilidad e idioma | Etiquetas «Listo para accesibilidad» y traducción al español |
 | Ligereza | Que no obligue a instalar muchos plugins para funcionar |
 
-**Actualizar.** Cuando un tema instalado tiene versión nueva, aparece un aviso en su tarjeta de Apariencia › Temas y en **Escritorio › Actualizaciones**. Si has modificado sus archivos, la actualización borrará tus cambios: por eso los cambios de código se hacen en un **tema hijo** (lección 21). Los cambios hechos en el editor del sitio se guardan en la base de datos y no se pierden.
+**Actualizar.** Cuando un tema instalado tiene versión nueva, aparece un aviso en su tarjeta de Apariencia › Temas y en **Escritorio › Actualizaciones**. Si has modificado sus archivos, la actualización borrará tus cambios: por eso los cambios de código se hacen en un **tema hijo** (lección 22). Los cambios hechos en el editor del sitio se guardan en la base de datos y no se pierden.
 
 **Borrar.** Abre Detalles del tema de un tema inactivo y pulsa **Borrar** (junto a Activar). Conserva siempre un tema por defecto instalado como reserva: si el tema activo falla, WordPress puede volver a él. Borra los temas que no uses: un tema olvidado y sin actualizar también puede ser una puerta de entrada para ataques.
 

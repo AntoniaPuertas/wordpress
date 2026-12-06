@@ -35,38 +35,39 @@
 ## Bloque 4 · Administración
 
 12. Plugins esenciales y cómo elegirlos
-13. Seguridad, copias de seguridad y actualizaciones
-14. Rendimiento y SEO básico
-15. Pasar un sitio de local a producción
+13. Trabajar con Elementor: editar páginas existentes, crear páginas, mantenimiento y migración a bloques
+14. Seguridad, copias de seguridad y actualizaciones
+15. Rendimiento y SEO básico
+16. Pasar un sitio de local a producción
 
 ## Bloque 5 · Fundamentos para desarrollar
 
-16. PHP, HTML, CSS y JS aplicados a WordPress
-17. Arquitectura: carpetas, base de datos y jerarquía de plantillas
-18. Hooks: acciones y filtros
-19. The Loop y WP_Query
-20. Herramientas: WP-CLI, wp-env, Node/npm y Git
+17. PHP, HTML, CSS y JS aplicados a WordPress
+18. Arquitectura: carpetas, base de datos y jerarquía de plantillas
+19. Hooks: acciones y filtros
+20. The Loop y WP_Query
+21. Herramientas: WP-CLI, wp-env, Node/npm y Git
 
 ## Bloque 6 · Crear plantillas (temas)
 
-21. Tema hijo
-22. Tema de bloques desde cero: style.css, theme.json y templates/
-23. Plantillas y partes de plantilla
-24. Patrones propios y variaciones de estilo
-25. functions.php: cargar scripts y estilos, soportes del tema
-26. Proyecto: tema completo y distribuible
+22. Tema hijo
+23. Tema de bloques desde cero: style.css, theme.json y templates/
+24. Plantillas y partes de plantilla
+25. Patrones propios y variaciones de estilo
+26. functions.php: cargar scripts y estilos, soportes del tema
+27. Proyecto: tema completo y distribuible
 
 ## Bloque 7 · Crear plugins
 
-27. Anatomía de un plugin
-28. Shortcodes y hooks
-29. Tipos de contenido y taxonomías personalizados
-30. Página de ajustes y Settings API
-31. Seguridad: sanitizar, escapar, nonces y capacidades
-32. API REST y endpoints propios
-33. Bloques con @wordpress/create-block
-34. Internacionalización
-35. Proyecto: plugin publicable
+28. Anatomía de un plugin
+29. Shortcodes y hooks
+30. Tipos de contenido y taxonomías personalizados
+31. Página de ajustes y Settings API
+32. Seguridad: sanitizar, escapar, nonces y capacidades
+33. API REST y endpoints propios
+34. Bloques con @wordpress/create-block
+35. Internacionalización
+36. Proyecto: plugin publicable
 
 ## Anexos
 

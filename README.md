@@ -46,10 +46,10 @@ Cada lección tiene tres materiales:
 ### Próximamente
 
 - **Bloque 3 · Diseñar sin código** (lección 11)
-- **Bloque 4 · Administración** (lecciones 12 a 15)
-- **Bloque 5 · Fundamentos para desarrollar** (lecciones 16 a 20)
-- **Bloque 6 · Crear plantillas (temas)** (lecciones 21 a 26)
-- **Bloque 7 · Crear plugins** (lecciones 27 a 35)
+- **Bloque 4 · Administración** (lecciones 12 a 16, con una lección sobre Elementor)
+- **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
+- **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
+- **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
 El temario completo está en [guion.md](guion.md).
 
