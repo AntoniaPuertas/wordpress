@@ -34,8 +34,7 @@ Cada lección tiene tres materiales:
 | 5 | [Entradas y páginas; categorías y etiquetas](lecciones/05-entradas-paginas-y-taxonomias/) | [Presentación](lecciones/05-entradas-paginas-y-taxonomias/presentacion.pdf) · [Chuleta](lecciones/05-entradas-paginas-y-taxonomias/chuleta.pdf) |
 | 6 | [El editor de bloques: bloques, patrones y bloques sincronizados](lecciones/06-editor-de-bloques/) | [Presentación](lecciones/06-editor-de-bloques/presentacion.pdf) · [Chuleta](lecciones/06-editor-de-bloques/chuleta.pdf) |
 | 7 | [Biblioteca de medios](lecciones/07-biblioteca-de-medios/) | [Presentación](lecciones/07-biblioteca-de-medios/presentacion.pdf) · [Chuleta](lecciones/07-biblioteca-de-medios/chuleta.pdf) |
-
-Lección 8, próximamente.
+| 8 | [Menús, navegación y comentarios](lecciones/08-menus-navegacion-y-comentarios/) | [Presentación](lecciones/08-menus-navegacion-y-comentarios/presentacion.pdf) · [Chuleta](lecciones/08-menus-navegacion-y-comentarios/chuleta.pdf) |
 
 ### Próximamente
 
