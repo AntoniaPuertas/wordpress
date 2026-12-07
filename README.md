@@ -53,10 +53,16 @@ Cada lección tiene tres materiales:
 | 14 | [Seguridad, copias de seguridad y actualizaciones](lecciones/14-seguridad-copias-y-actualizaciones/) | [Presentación](lecciones/14-seguridad-copias-y-actualizaciones/presentacion.pdf) · [Chuleta](lecciones/14-seguridad-copias-y-actualizaciones/chuleta.pdf) |
 | 15 | [Rendimiento y SEO básico](lecciones/15-rendimiento-y-seo/) | [Presentación](lecciones/15-rendimiento-y-seo/presentacion.pdf) · [Chuleta](lecciones/15-rendimiento-y-seo/chuleta.pdf) |
 
+### Bloque 5 · Fundamentos para desarrollar
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 17 | [PHP, HTML, CSS y JavaScript aplicados a WordPress](lecciones/17-php-html-css-js/) | [Presentación](lecciones/17-php-html-css-js/presentacion.pdf) · [Chuleta](lecciones/17-php-html-css-js/chuleta.pdf) |
+
 ### Próximamente
 
 - **Bloque 4 · Administración** (lección 16)
-- **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
+- **Bloque 5 · Fundamentos para desarrollar** (lecciones 18 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
