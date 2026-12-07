@@ -1,0 +1,43 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: servidor de «producción» de la lección 16",
+		"description": "Un WordPress recién instalado, en español y con acceso a internet, con All-in-One WP Migration activo y abierto en su pantalla de importación. Hace de hosting de producción en la práctica de la lección 16.",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/wp-admin/admin.php?page=ai1wm_import",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "all-in-one-wp-migration"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nupdate_option('blogname', 'Mi sitio en producción');\nupdate_option('timezone_string', 'Europe/Madrid');\n"
+		}
+	]
+}
