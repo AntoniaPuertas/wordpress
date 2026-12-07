@@ -49,10 +49,11 @@ Cada lección tiene tres materiales:
 | N.º | Lección | Materiales |
 | --- | --- | --- |
 | 12 | [Plugins esenciales y cómo elegirlos](lecciones/12-plugins-esenciales/) | [Presentación](lecciones/12-plugins-esenciales/presentacion.pdf) · [Chuleta](lecciones/12-plugins-esenciales/chuleta.pdf) |
+| 13 | [Trabajar con Elementor](lecciones/13-trabajar-con-elementor/) | [Presentación](lecciones/13-trabajar-con-elementor/presentacion.pdf) · [Chuleta](lecciones/13-trabajar-con-elementor/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 4 · Administración** (lecciones 13 a 16, con una lección sobre Elementor)
+- **Bloque 4 · Administración** (lecciones 14 a 16)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
