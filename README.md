@@ -51,10 +51,11 @@ Cada lección tiene tres materiales:
 | 12 | [Plugins esenciales y cómo elegirlos](lecciones/12-plugins-esenciales/) | [Presentación](lecciones/12-plugins-esenciales/presentacion.pdf) · [Chuleta](lecciones/12-plugins-esenciales/chuleta.pdf) |
 | 13 | [Trabajar con Elementor](lecciones/13-trabajar-con-elementor/) | [Presentación](lecciones/13-trabajar-con-elementor/presentacion.pdf) · [Chuleta](lecciones/13-trabajar-con-elementor/chuleta.pdf) |
 | 14 | [Seguridad, copias de seguridad y actualizaciones](lecciones/14-seguridad-copias-y-actualizaciones/) | [Presentación](lecciones/14-seguridad-copias-y-actualizaciones/presentacion.pdf) · [Chuleta](lecciones/14-seguridad-copias-y-actualizaciones/chuleta.pdf) |
+| 15 | [Rendimiento y SEO básico](lecciones/15-rendimiento-y-seo/) | [Presentación](lecciones/15-rendimiento-y-seo/presentacion.pdf) · [Chuleta](lecciones/15-rendimiento-y-seo/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 4 · Administración** (lecciones 15 y 16)
+- **Bloque 4 · Administración** (lección 16)
 - **Bloque 5 · Fundamentos para desarrollar** (lecciones 17 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
