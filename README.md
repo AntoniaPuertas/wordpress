@@ -8,7 +8,7 @@ Cada lección tiene tres materiales:
 - **Presentación (PDF)**: las diapositivas que se usan en clase.
 - **Chuleta (PDF)**: un resumen de una página A4 para imprimir.
 
-**Versión de referencia:** WordPress 7.1 (capturas tomadas en WordPress 7.1.5, en diciembre de 2026).
+**Versión de referencia:** WordPress 7.1 (capturas tomadas en WordPress 7.1.5, en diciembre de 2026). Desde la lección 18, WordPress 7.2 «Vince», publicada el 8 de diciembre de 2026.
 
 ## Cómo seguir el curso
 
@@ -59,10 +59,11 @@ Cada lección tiene tres materiales:
 | N.º | Lección | Materiales |
 | --- | --- | --- |
 | 17 | [PHP, HTML, CSS y JavaScript aplicados a WordPress](lecciones/17-php-html-css-js/) | [Presentación](lecciones/17-php-html-css-js/presentacion.pdf) · [Chuleta](lecciones/17-php-html-css-js/chuleta.pdf) |
+| 18 | [Arquitectura: carpetas, base de datos y jerarquía de plantillas](lecciones/18-arquitectura-y-plantillas/) | [Presentación](lecciones/18-arquitectura-y-plantillas/presentacion.pdf) · [Chuleta](lecciones/18-arquitectura-y-plantillas/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 5 · Fundamentos para desarrollar** (lecciones 18 a 21)
+- **Bloque 5 · Fundamentos para desarrollar** (lecciones 19 a 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
