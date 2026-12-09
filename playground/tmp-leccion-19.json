@@ -248,6 +248,10 @@
 		{
 			"step": "runPHP",
 			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n// Plantilla propia «Página: Horario» (page-horario), como si se hubiera creado en Apariencia › Editor › Plantillas.\n$base = get_block_template('twentytwentyfive//page');\n$aviso = \"<!-- wp:paragraph {\\\"className\\\":\\\"aviso-destacado\\\"} -->\\n<p class=\\\"aviso-destacado\\\">Esta página usa su propia plantilla: <strong>page-horario</strong>.</p>\\n<!-- /wp:paragraph -->\\n\\n\";\n$content = preg_replace('/<!-- wp:post-content/', $aviso . '<!-- wp:post-content', $base->content, 1);\n$id = wp_insert_post(array(\n\t'post_type'    => 'wp_template',\n\t'post_name'    => 'page-horario',\n\t'post_title'   => 'Página: Horario',\n\t'post_excerpt' => 'Plantilla propia de la página Horario.',\n\t'post_status'  => 'publish',\n\t'post_author'  => 1,\n\t'post_content' => $content,\n));\nwp_set_object_terms($id, 'twentytwentyfive', 'wp_theme');\n"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/admin.php';\nrequire_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';\n// Instala las traducciones pendientes (Query Monitor en español).\nwp_clean_update_cache();\nwp_update_plugins();\nwp_update_themes();\n$upgrader = new Language_Pack_Upgrader( new Automatic_Upgrader_Skin() );\n$upgrader->bulk_upgrade();\n"
 		}
 	],
 	"features": {
