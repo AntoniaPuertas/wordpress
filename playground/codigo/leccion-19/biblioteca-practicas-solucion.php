@@ -96,7 +96,7 @@ add_filter( 'admin_footer_text', 'biblioteca_pie_escritorio' );
 function biblioteca_aviso_escritorio() {
 	$pantalla = get_current_screen();
 	if ( $pantalla && 'dashboard' === $pantalla->id ) {
-		echo '<div class="notice notice-info"><p>Recuerda: el club de lectura vuelve el jueves 8 de enero.</p></div>';
+		echo '<div class="notice notice-info"><p>Recuerda: el club de lectura vuelve el jueves 7 de enero.</p></div>';
 	}
 }
 add_action( 'admin_notices', 'biblioteca_aviso_escritorio' );
