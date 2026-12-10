@@ -1,0 +1,264 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: solución de la lección 20",
+		"description": "La Biblioteca del barrio con la práctica de la lección 20 terminada: el shortcode [ultimas_noticias] (WP_Query con las 3 últimas noticias) en la página Novedades y pre_get_posts en la página Noticias (4 entradas por página y sin la categoría General).",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/novedades/",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "wordpress.org/themes",
+				"slug": "twentytwentyfive"
+			},
+			"ifAlreadyInstalled": "overwrite",
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "wordpress.org/themes",
+				"slug": "twentytwentyone"
+			},
+			"options": {
+				"activate": false
+			}
+		},
+		{
+			"step": "mkdir",
+			"path": "/tmp/medios"
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/fachada-biblioteca.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/fachada-biblioteca.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/club-de-lectura.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/club-de-lectura.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/cuentacuentos.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/cuentacuentos.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/programa-enero.pdf",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/programa-enero.pdf"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/estanteria-novedades.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/estanteria-novedades.jpg"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/tmp/medios/parque-lectura-grande.jpg",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/media/parque-lectura-grande.jpg"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nupdate_option('blogname', 'Biblioteca del barrio');\nupdate_option('blogdescription', 'Libros, actividades y encuentros cerca de casa');\nupdate_option('timezone_string', 'Europe/Madrid');\nupdate_option('permalink_structure', '/%postname%/');\nwp_update_post(array('ID' => 1, 'post_title' => '¡Hola, mundo!', 'post_name' => 'hola-mundo'));\nwp_update_post(array('ID' => 2, 'post_title' => 'Página de ejemplo', 'post_name' => 'pagina-ejemplo'));\nwp_update_post(array('ID' => 3, 'post_title' => 'Política de privacidad', 'post_name' => 'politica-privacidad'));\nwp_update_term(1, 'category', array('name' => 'General', 'slug' => 'general'));\nforeach (array('laura' => 'editor', 'pablo' => 'contributor') as $login => $role) {\n\tif (!username_exists($login)) {\n\t\twp_insert_user(array('user_login' => $login, 'user_email' => $login . '@example.com', 'user_pass' => wp_generate_password(), 'role' => $role));\n\t}\n}\nfunction biblio_cat($name, $parent = 0) {\n\t$term = wp_insert_term($name, 'category', array('parent' => $parent));\n\treturn is_wp_error($term) ? 0 : $term['term_id'];\n}\n$noticias = biblio_cat('Noticias');\n$actividades = biblio_cat('Actividades');\n$club = biblio_cat('Club de lectura', $actividades);\n$talleres = biblio_cat('Talleres infantiles', $actividades);\n$resenas = biblio_cat('Reseñas');\nfunction biblio_post($title, $status, $date, $args = array()) {\n\treturn wp_insert_post(array_merge(array(\n\t\t'post_title' => $title, 'post_status' => $status, 'post_date' => $date, 'post_author' => 1,\n\t\t'post_content' => '<!-- wp:paragraph --><p>' . $title . '.</p><!-- /wp:paragraph -->',\n\t), $args));\n}\nbiblio_post('Nuevo horario de invierno', 'publish', '2026-12-01 10:00:00', array('post_category' => array($noticias), 'tags_input' => array('horarios')));\nbiblio_post('El club de lectura vuelve en enero', 'publish', '2026-12-02 12:00:00', array('post_category' => array($club), 'tags_input' => array('novela')));\nbiblio_post('Reseña: cinco novelas para el invierno', 'draft', '2026-12-04 09:00:00', array('post_category' => array($resenas), 'tags_input' => array('novela', 'recomendaciones')));\nbiblio_post('Taller de cuentacuentos para peques', 'future', '2026-12-20 11:00:00', array('post_category' => array($talleres), 'tags_input' => array('infantil')));\nbiblio_post('Programa de actividades de enero', 'draft', '2026-12-04 12:00:00', array('post_category' => array($actividades), 'post_content' => '<!-- wp:heading --><h2 class=\"wp-block-heading\">Actividades de enero</h2><!-- /wp:heading --><!-- wp:paragraph --><p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p><!-- /wp:paragraph --><!-- wp:list --><ul class=\"wp-block-list\"><!-- wp:list-item --><li>Club de lectura: jueves 8 a las 18:30</li><!-- /wp:list-item --><!-- wp:list-item --><li>Cuentacuentos: sábado 17 a las 11:00</li><!-- /wp:list-item --><!-- wp:list-item --><li>Taller de escritura: martes 27 a las 19:00</li><!-- /wp:list-item --></ul><!-- /wp:list --><!-- wp:quote --><blockquote class=\"wp-block-quote\"><!-- wp:paragraph --><p>Todas las actividades son gratuitas para las personas socias.</p><!-- /wp:paragraph --></blockquote><!-- /wp:quote --><!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\">Inscríbete</a></div><!-- /wp:button --></div><!-- /wp:buttons -->'));\nbiblio_post('Quiénes somos', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 1));\n$servicios = biblio_post('Servicios', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 2));\nbiblio_post('Préstamo de libros', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'post_parent' => $servicios, 'menu_order' => 1));\nbiblio_post('Wifi y ordenadores', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'post_parent' => $servicios, 'menu_order' => 2));\nbiblio_post('Contacto', 'publish', '2026-11-18 17:27:00', array('post_type' => 'page', 'menu_order' => 3));\n\n// Estado al terminar la lección 6: tabla en el programa y patrón sincronizado.\n$programa = current(get_posts(array('title' => 'Programa de actividades de enero', 'post_status' => 'draft', 'numberposts' => 1)));\n$aviso = wp_insert_post(array(\n\t'post_type' => 'wp_block', 'post_status' => 'publish', 'post_title' => 'Aviso para socios', 'post_author' => 1,\n\t'post_content' => '<!-- wp:quote --><blockquote class=\"wp-block-quote\"><!-- wp:paragraph --><p>Todas las actividades son gratuitas para socios y socias.</p><!-- /wp:paragraph --></blockquote><!-- /wp:quote -->',\n));\nif ($programa) {\n\twp_update_post(array('ID' => $programa->ID, 'post_content' => '<!-- wp:heading --><h2 class=\"wp-block-heading\">Actividades de enero</h2><!-- /wp:heading --><!-- wp:table {\"hasFixedLayout\":false,\"className\":\"is-style-stripes\"} --><figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Actividad</th><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Club de lectura</td><td>Jueves 8</td><td>18:30</td></tr><tr><td>Cuentacuentos</td><td>Sábado 17</td><td>11:00</td></tr><tr><td>Taller de escritura</td><td>Martes 27</td><td>19:00</td></tr></tbody></table></figure><!-- /wp:table --><!-- wp:paragraph --><p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p><!-- /wp:paragraph --><!-- wp:block {\"ref\":' . $aviso . '} /-->'));\n}\n// Medios de ejemplo de la lección 7.\nrequire_once ABSPATH . 'wp-admin/includes/image.php';\nrequire_once ABSPATH . 'wp-admin/includes/file.php';\nrequire_once ABSPATH . 'wp-admin/includes/media.php';\nfunction biblio_medio($file, $title, $alt) {\n\t$tmp = wp_tempnam($file);\n\tcopy('/tmp/medios/' . $file, $tmp);\n\t$id = media_handle_sideload(array('name' => $file, 'tmp_name' => $tmp), 0, $title, array('post_author' => 1));\n\tif (!is_wp_error($id) && $alt) {\n\t\tupdate_post_meta($id, '_wp_attachment_image_alt', $alt);\n\t}\n\treturn $id;\n}\n\n$fachada = biblio_medio('fachada-biblioteca.jpg', 'Fachada de la biblioteca', 'Fachada de la Biblioteca del barrio con la puerta de entrada y dos árboles');\n$club = biblio_medio('club-de-lectura.jpg', 'Club de lectura', 'Libro abierto, unas gafas y una taza sobre la mesa del club de lectura');\n$cuentos = biblio_medio('cuentacuentos.jpg', 'Cuentacuentos', 'Castillo de cuento bajo un cielo de noche con luna y estrellas');\n$pdf = biblio_medio('programa-enero.pdf', 'Programa de actividades de enero', '');\nbiblio_medio('estanteria-novedades.jpg', 'Estantería de novedades', 'Estantería de madera llena de libros de colores');\nbiblio_medio('parque-lectura-grande.jpg', 'Parque de lectura', 'Banco con libros en un parque, con colinas y sol al fondo');\n\n// Programa de enero al terminar la lección 7: imagen, galería y archivo. Se publica.\nfunction biblio_img($id, $extra = '') {\n\t$src = wp_get_attachment_image_url($id, 'large');\n\t$alt = esc_attr(get_post_meta($id, '_wp_attachment_image_alt', true));\n\treturn '<!-- wp:image {\"id\":' . $id . ',\"sizeSlug\":\"large\",\"linkDestination\":\"none\"' . $extra . '} --><figure class=\"wp-block-image size-large\"><img src=\"' . $src . '\" alt=\"' . $alt . '\" class=\"wp-image-' . $id . '\"/></figure><!-- /wp:image -->';\n}\nif ($programa) {\n\t$pdf_url = wp_get_attachment_url($pdf);\n\t$contenido = '<!-- wp:heading --><h2 class=\"wp-block-heading\">Actividades de enero</h2><!-- /wp:heading -->' . biblio_img($club)\n\t\t. '<!-- wp:table {\"className\":\"is-style-stripes\"} --><figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Actividad</th><th>Día</th><th>Hora</th></tr></thead><tbody><tr><td>Club de lectura</td><td>Jueves 8</td><td>18:30</td></tr><tr><td>Cuentacuentos</td><td>Sábado 17</td><td>11:00</td></tr><tr><td>Taller de escritura</td><td>Martes 27</td><td>19:00</td></tr></tbody></table></figure><!-- /wp:table -->'\n\t\t. '<!-- wp:paragraph --><p>Este mes vuelven el club de lectura, los cuentacuentos y un taller de escritura para adultos.</p><!-- /wp:paragraph -->'\n\t\t. '<!-- wp:gallery {\"linkTo\":\"none\",\"aspectRatio\":\"3/2\"} --><figure class=\"wp-block-gallery has-nested-images columns-default is-cropped\">' . biblio_img($cuentos, ',\"aspectRatio\":\"3/2\",\"scale\":\"cover\"') . biblio_img($club, ',\"aspectRatio\":\"3/2\",\"scale\":\"cover\"') . biblio_img($fachada, ',\"aspectRatio\":\"3/2\",\"scale\":\"cover\"') . '</figure><!-- /wp:gallery -->'\n\t\t. '<!-- wp:block {\"ref\":' . $aviso . '} /-->'\n\t\t. '<!-- wp:file {\"id\":' . $pdf . ',\"href\":\"' . $pdf_url . '\"} --><div class=\"wp-block-file\"><a href=\"' . $pdf_url . '\">Programa de actividades de enero</a><a href=\"' . $pdf_url . '\" class=\"wp-block-file__button wp-element-button\" download>Descargar</a></div><!-- /wp:file -->';\n\twp_update_post(array('ID' => $programa->ID, 'post_status' => 'publish', 'post_date' => '2026-12-05 10:00:00', 'post_content' => $contenido));\n\tset_post_thumbnail($programa->ID, $club);\n}\n\n// Comentarios de ejemplo en «El club de lectura vuelve en enero».\n$entrada = current(get_posts(array('title' => 'El club de lectura vuelve en enero', 'numberposts' => 1)));\nif ($entrada) {\n\tfunction biblio_comentario($post, $autor, $correo, $texto, $estado, $fecha, $padre = 0, $user = 0) {\n\t\treturn wp_insert_comment(array(\n\t\t\t'comment_post_ID' => $post, 'comment_author' => $autor, 'comment_author_email' => $correo,\n\t\t\t'comment_content' => $texto, 'comment_approved' => $estado, 'comment_date' => $fecha,\n\t\t\t'comment_parent' => $padre, 'user_id' => $user, 'comment_author_IP' => '192.0.2.' . rand(2, 250),\n\t\t));\n\t}\n\t$c1 = biblio_comentario($entrada->ID, 'Lucía Pérez', 'lucia@example.com', '¡Qué buena noticia! ¿Qué libro leeremos en la primera sesión?', 1, '2026-12-02 18:10:00');\n\tbiblio_comentario($entrada->ID, 'admin', 'admin@localhost.com', 'Empezaremos con «La ridícula idea de no volver a verte», de Rosa Montero. ¡Te esperamos, Lucía!', 1, '2026-12-02 19:00:00', $c1, 1);\n\t$c2 = biblio_comentario($entrada->ID, 'Andrés Gil', 'andres@example.com', 'Me apunto. ¿Hace falta inscribirse antes o basta con venir el jueves?', 1, '2026-12-03 09:25:00');\n\tbiblio_comentario($entrada->ID, 'admin', 'admin@localhost.com', 'No hace falta inscribirse: basta con venir el jueves a las 18:30.', 1, '2026-12-06 10:00:00', $c2, 1);\n\tbiblio_comentario($entrada->ID, 'Marta Ruiz', 'marta@example.com', '¿Habrá también un grupo los sábados por la mañana? Entre semana trabajo hasta tarde.', 1, '2026-12-04 21:40:00');\n}\nwp_update_comment(array('comment_ID' => 1, 'comment_author' => 'Un comentarista de WordPress', 'comment_content' => 'Hola, esto es un comentario. Para empezar a moderar, editar y borrar comentarios, visita la pantalla de comentarios en el escritorio.'));\nwp_trash_comment(1);\nupdate_option('comment_moderation', 1);\nupdate_option('comment_previously_approved', 1);\nglobal $wp_rewrite;\n$wp_rewrite->set_permalink_structure('/%postname%/');\nflush_rewrite_rules();\n\n// Estado al terminar la lección 8: «Menú principal» hecho a mano.\nfunction biblio_pagina($titulo) {\n\t$p = current(get_posts(array('post_type' => 'page', 'title' => $titulo, 'numberposts' => 1)));\n\treturn $p ? $p->ID : 0;\n}\nfunction biblio_enlace($titulo) {\n\t$id = biblio_pagina($titulo);\n\treturn '<!-- wp:navigation-link ' . wp_json_encode(array('label' => $titulo, 'type' => 'page', 'id' => $id, 'url' => get_permalink($id), 'kind' => 'post-type'), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . ' /-->';\n}\n$serv = biblio_pagina('Servicios');\n$menu = biblio_enlace('Quiénes somos')\n\t. '<!-- wp:navigation-submenu ' . wp_json_encode(array('label' => 'Servicios', 'type' => 'page', 'id' => $serv, 'url' => get_permalink($serv), 'kind' => 'post-type'), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . ' -->'\n\t. biblio_enlace('Préstamo de libros') . biblio_enlace('Wifi y ordenadores')\n\t. '<!-- /wp:navigation-submenu -->'\n\t. biblio_enlace('Contacto')\n\t. '<!-- wp:navigation-link {\"label\":\"Catálogo BNE\",\"url\":\"https://www.bne.es\",\"kind\":\"custom\",\"opensInNewTab\":true} /-->';\nwp_insert_post(array('post_type' => 'wp_navigation', 'post_status' => 'publish', 'post_title' => 'Menú principal', 'post_author' => 1, 'post_content' => $menu));\n\n// Estado al terminar la lección 9: menú clásico creado en Twenty Twenty-One (sin uso con un tema de bloques).\n$clasico = wp_create_nav_menu('Menú clásico');\nif (!is_wp_error($clasico)) {\n\tforeach (array('Quiénes somos', 'Servicios', 'Contacto') as $i => $titulo) {\n\t\twp_update_nav_menu_item($clasico, 0, array('menu-item-object-id' => biblio_pagina($titulo), 'menu-item-object' => 'page', 'menu-item-type' => 'post_type', 'menu-item-status' => 'publish', 'menu-item-position' => $i + 1));\n\t}\n\tset_theme_mod('nav_menu_locations', array('primary' => $clasico));\n}\n"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\n$reg = WP_Block_Patterns_Registry::get_instance();\n$want = array('Encabezado corto y párrafo con imagen a la izquierda', 'Servicios, 3 columnas');\n$html = '';\nforeach ($want as $t) { foreach ($reg->get_all_registered() as $p) { if ($p['title'] === $t) { $html .= $p['content']; } } }\n$up = wp_upload_dir();\n$img = function($n) { global $wpdb; $id = $wpdb->get_var($wpdb->prepare(\"SELECT ID FROM {$wpdb->posts} WHERE post_type='attachment' AND guid LIKE %s ORDER BY ID LIMIT 1\", '%/' . $n . '%')); return $id ? wp_get_attachment_url($id) : ''; };\n$html = str_replace(array('Novedades','Saber más','Nuestros servicios','Recoge','Ensamblador','Entrega'), array('Tu biblioteca, cerca de casa','Hazte socio','Nuestros servicios','Préstamo de libros','Wifi y ordenadores','Club de lectura'), $html);\n$html = preg_replace('/Como las flores que florecen en lugares inesperados, cada historia se despliega con belleza y resistencia, revelando maravillas ocultas\\./u', 'Préstamo de libros, wifi gratuito, club de lectura y actividades para toda la familia. Ven a conocernos.', $html, 1);\n$rep = array('Llévate hasta seis libros durante tres semanas con tu carné de socio.','Conexión gratuita y diez puestos con ordenador e impresora.','Un libro al mes y una charla los jueves por la tarde. Abierto a todo el barrio.');\nforeach ($rep as $r) { $html = preg_replace('/Como las flores que florecen en lugares inesperados, cada historia se desarrolla con belleza y resistencia/u', $r, $html, 1); }\n$imgs = array($img('fachada-biblioteca'), $img('estanteria-novedades'), $img('parque-lectura-grande'), $img('club-de-lectura'));\n$i = 0;\n$html = preg_replace_callback('#https?://[^\"\\s]+?/assets/images/[^\"\\s]+?\\.(webp|jpg|png)#', function($m) use (&$i, $imgs) { $u = $imgs[min($i, 3)]; $i++; return $u; }, $html);\n$id = wp_insert_post(array('post_type'=>'page','post_status'=>'publish','post_title'=>'Inicio','post_author'=>1,'post_content'=>$html));\nupdate_option('show_on_front','page'); update_option('page_on_front',$id);\n$blog = wp_insert_post(array('post_type'=>'page','post_status'=>'publish','post_title'=>'Noticias','post_author'=>1,'post_content'=>''));\nupdate_option('page_for_posts',$blog);\n"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "contact-form-7"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "elementor"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "akismet"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n\n// Estado al terminar la lección 12: Contact Form 7 configurado en la página Contacto y sin Hello Dolly.\nif (file_exists(WP_PLUGIN_DIR . '/hello.php')) { unlink(WP_PLUGIN_DIR . '/hello.php'); }\n$auto = (array) get_site_option('auto_update_plugins', array());\n$auto[] = 'contact-form-7/wp-contact-form-7.php';\nupdate_site_option('auto_update_plugins', array_values(array_unique($auto)));\n$form = current(get_posts(array('post_type' => 'wpcf7_contact_form', 'numberposts' => 1, 'post_status' => 'any')));\n$contacto = current(get_posts(array('post_type' => 'page', 'title' => 'Contacto', 'numberposts' => 1)));\nif ($form) {\n\twp_update_post(array('ID' => $form->ID, 'post_title' => 'Contacto de la Biblioteca'));\n\t$hash = get_post_meta($form->ID, '_hash', true);\n\t$hash = $hash ? substr($hash, 0, 7) : $form->ID;\n\tif ($contacto) {\n\t\t$bloque = '<!-- wp:contact-form-7/contact-form-selector {\"id\":' . $form->ID . ',\"hash\":\"' . $hash . '\",\"title\":\"Contacto de la Biblioteca\"} --><div class=\"wp-block-contact-form-7-contact-form-selector\">[contact-form-7 id=\"' . $hash . '\" title=\"Contacto de la Biblioteca\"]</div><!-- /wp:contact-form-7/contact-form-selector -->';\n\t\twp_update_post(array('ID' => $contacto->ID, 'post_content' => $contacto->post_content . $bloque));\n\t}\n}\n\n// Elementor sin asistente de bienvenida ni avisos.\ndelete_transient('elementor_activation_redirect');\nupdate_option('elementor_onboarded', 1);\nupdate_option('elementor_tracker_notice', '1');\nupdate_option('elementor_allow_tracking', 'no');\n\nglobal $wpdb;\n$adj = function ($n) use ($wpdb) {\n\t$id = (int) $wpdb->get_var($wpdb->prepare(\"SELECT ID FROM {$wpdb->posts} WHERE post_type='attachment' AND guid LIKE %s ORDER BY ID LIMIT 1\", '%/' . $n . '%'));\n\treturn array('id' => $id, 'url' => $id ? wp_get_attachment_url($id) : '', 'alt' => '', 'source' => 'library');\n};\n$n = 0;\n$id = function () use (&$n) { $n++; return substr(md5('biblio' . $n), 0, 7); };\n$pad = function ($t, $r, $b, $l) { return array('unit' => 'px', 'top' => (string) $t, 'right' => (string) $r, 'bottom' => (string) $b, 'left' => (string) $l, 'isLinked' => false); };\n$w = function ($type, $settings) use ($id) { return array('id' => $id(), 'elType' => 'widget', 'widgetType' => $type, 'settings' => $settings, 'elements' => array()); };\n$c = function ($settings, $elements, $inner = false) use ($id) { return array('id' => $id(), 'elType' => 'container', 'settings' => $settings, 'elements' => $elements, 'isInner' => $inner); };\n$acento = array('background_color' => 'globals/colors?id=accent');\n\n$caja = function ($img, $titulo, $texto) use ($w, $c, $adj) {\n\treturn $c(array('content_width' => 'full', 'width' => array('unit' => '%', 'size' => 33), 'flex_direction' => 'column'), array(\n\t\t$w('image-box', array('image' => $adj($img), 'title_text' => $titulo, 'description_text' => $texto, 'title_size' => 'h3', 'image_size' => array('unit' => '%', 'size' => 100))),\n\t), true);\n};\n$paso = function ($texto, $icono) { static $k = 0; $k++; return array('_id' => 'paso' . $k, 'text' => $texto, 'selected_icon' => array('value' => $icono, 'library' => 'fa-solid')); };\n\n$datos = array(\n\t$c(array(\n\t\t'content_width' => 'boxed', 'flex_direction' => 'column', 'flex_justify_content' => 'center', 'flex_align_items' => 'center',\n\t\t'min_height' => array('unit' => 'px', 'size' => 460),\n\t\t'background_background' => 'classic', 'background_image' => $adj('cuentacuentos'), 'background_position' => 'center center', 'background_size' => 'cover',\n\t\t'background_overlay_background' => 'classic', 'background_overlay_color' => '#1D2327', 'background_overlay_opacity' => array('unit' => 'px', 'size' => 0.65),\n\t\t'padding' => $pad(80, 24, 80, 24),\n\t), array(\n\t\t$w('heading', array('title' => 'Actividades de invierno', 'header_size' => 'h1', 'align' => 'center', 'title_color' => '#FFFFFF')),\n\t\t$w('text-editor', array('editor' => '<p>Talleres, cuentacuentos y club de lectura para todo el barrio. Gratis para las personas socias.</p>', 'align' => 'center', 'text_color' => '#F6F7F7')),\n\t\t$w('button', array('text' => 'Ver el programa', 'link' => array('url' => home_url('/programa-de-actividades-de-enero/'), 'is_external' => '', 'nofollow' => ''), 'align' => 'center', 'size' => 'md', '__globals__' => $acento)),\n\t)),\n\t$c(array('content_width' => 'boxed', 'flex_direction' => 'column', 'padding' => $pad(64, 24, 64, 24)), array(\n\t\t$w('heading', array('title' => 'Este invierno en la biblioteca', 'header_size' => 'h2', 'align' => 'center')),\n\t\t$c(array('content_width' => 'full', 'flex_direction' => 'row', 'flex_gap' => array('unit' => 'px', 'size' => 32, 'column' => '32', 'row' => '32')), array(\n\t\t\t$caja('club-de-lectura', 'Club de lectura', 'Jueves a las 18:30. Un libro al mes y una charla con café.'),\n\t\t\t$caja('cuentacuentos', 'Cuentacuentos', 'Sábados a las 11:00, para peques de 3 a 8 años.'),\n\t\t\t$caja('estanteria-novedades', 'Taller de escritura', 'Martes a las 19:00. Para adultos, sin experiencia previa.'),\n\t\t), true),\n\t)),\n\t$c(array('content_width' => 'boxed', 'flex_direction' => 'row', 'flex_align_items' => 'center', 'flex_gap' => array('unit' => 'px', 'size' => 48, 'column' => '48', 'row' => '48'),\n\t\t'background_background' => 'classic', 'background_color' => '#F6F7F7', 'padding' => $pad(64, 24, 64, 24)), array(\n\t\t$c(array('content_width' => 'full', 'width' => array('unit' => '%', 'size' => 50)), array(\n\t\t\t$w('image', array('image' => $adj('fachada-biblioteca'), 'image_size' => 'large')),\n\t\t), true),\n\t\t$c(array('content_width' => 'full', 'width' => array('unit' => '%', 'size' => 50), 'flex_direction' => 'column'), array(\n\t\t\t$w('heading', array('title' => 'Cómo apuntarte', 'header_size' => 'h2')),\n\t\t\t$w('icon-list', array('icon_list' => array(\n\t\t\t\t$paso('Hazte socio o socia en el mostrador', 'fas fa-id-card'),\n\t\t\t\t$paso('Elige la actividad y apúntate en la lista', 'fas fa-tasks'),\n\t\t\t\t$paso('Llega diez minutos antes de empezar', 'fas fa-clock'),\n\t\t\t))),\n\t\t\t$w('button', array('text' => 'Contacta con nosotros', 'link' => array('url' => home_url('/contacto/'), 'is_external' => '', 'nofollow' => ''), 'size' => 'md', '__globals__' => $acento)),\n\t\t), true),\n\t)),\n);\n\n$pagina = wp_insert_post(array('post_type' => 'page', 'post_status' => 'publish', 'post_title' => 'Actividades de invierno', 'post_name' => 'actividades-de-invierno', 'post_author' => 1, 'post_date' => '2026-12-06 09:00:00', 'menu_order' => 4));\nupdate_post_meta($pagina, '_wp_page_template', 'page-no-title');\n\n// Colores globales del kit: azul de acento de la Biblioteca.\n$kit_id = (int) get_option('elementor_active_kit');\nif (class_exists('\\Elementor\\Plugin')) {\n\tif ($kit_id) {\n\t\t$kit = \\Elementor\\Plugin::$instance->documents->get($kit_id, false);\n\t\t$ajustes = (array) get_post_meta($kit_id, '_elementor_page_settings', true);\n\t\t$ajustes['system_colors'] = array(\n\t\t\tarray('_id' => 'primary', 'title' => 'Principal', 'color' => '#1D2327'),\n\t\t\tarray('_id' => 'secondary', 'title' => 'Secundario', 'color' => '#50575E'),\n\t\t\tarray('_id' => 'text', 'title' => 'Texto', 'color' => '#3C434A'),\n\t\t\tarray('_id' => 'accent', 'title' => 'Acento', 'color' => '#3858E9'),\n\t\t);\n\t\t$ajustes['site_name'] = 'Biblioteca del barrio';\n\t\tupdate_post_meta($kit_id, '_elementor_page_settings', $ajustes);\n\t}\n\t$doc = \\Elementor\\Plugin::$instance->documents->get($pagina, false);\n\t$doc->set_is_built_with_elementor(true);\n\t$doc->save(array('elements' => $datos, 'settings' => array('template' => 'page-no-title')));\n\t\\Elementor\\Plugin::$instance->files_manager->clear_cache();\n}\nif (true) {\n\tupdate_post_meta($pagina, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($pagina, '_elementor_template_type', 'wp-page');\n\tif (!get_post_meta($pagina, '_elementor_data', true)) { update_post_meta($pagina, '_elementor_data', wp_slash(wp_json_encode($datos))); }\n\tif (defined('ELEMENTOR_VERSION')) { update_post_meta($pagina, '_elementor_version', ELEMENTOR_VERSION); }\n}\n"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "updraftplus"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "two-factor"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\n// Estado al terminar la práctica de la lección 13.\n$p = current(get_posts(array('post_type' => 'page', 'name' => 'actividades-de-invierno', 'numberposts' => 1)));\nif ($p) {\n\t$d = get_post_meta($p->ID, '_elementor_data', true);\n\t$d = str_replace(array('\"Actividades de invierno\"', 'Contacta con nosotros'), array('\"Actividades de invierno 2027\"', 'Escríbenos'), $d);\n\tupdate_post_meta($p->ID, '_elementor_data', wp_slash($d));\n\tif (class_exists('\\\\Elementor\\\\Plugin')) { \\Elementor\\Plugin::$instance->files_manager->clear_cache(); }\n}\n// Estado al terminar la práctica de la lección 14: UpdraftPlus configurado, sin asistente.\nupdate_option('updraft_interval', 'weekly');\nupdate_option('updraft_interval_database', 'daily');\nupdate_option('updraft_retain', 2);\nupdate_option('updraft_retain_db', 2);\nupdate_option('updraftplus_tour_cancelled_on', 'intro');\nupdate_option('updraftplus_dismissedautobackup', time() + 365 * 86400);\n// Olvido para la lección 15: la web pide a los buscadores que no la indexen.\nupdate_option('blog_public', '0');\n// Entrada nueva con una foto sin optimizar (4000 x 3000, 4 MB), sin texto alternativo ni extracto.\nrequire_once ABSPATH . 'wp-admin/includes/image.php';\nrequire_once ABSPATH . 'wp-admin/includes/file.php';\nrequire_once ABSPATH . 'wp-admin/includes/media.php';\nwp_set_current_user(1);\nif (!get_page_by_path('abrimos-el-rincon-de-lectura-del-parque', OBJECT, 'post')) {\n\t$tmp = '/tmp/medios/parque-lectura-copia.jpg';\n\tcopy('/tmp/medios/parque-lectura-grande.jpg', $tmp);\n\t$post_id = wp_insert_post(array('post_title' => 'Abrimos el rincón de lectura del parque', 'post_status' => 'publish', 'post_author' => 1, 'post_content' => '', 'post_date' => '2026-12-05 10:00:00'));\n\t$att = media_handle_sideload(array('name' => 'IMG_20261203_101544.jpg', 'tmp_name' => $tmp), $post_id, 'IMG_20261203_101544');\n\t$cat = get_category_by_slug('noticias');\n\tif ($cat) { wp_set_post_categories($post_id, array($cat->term_id)); }\n\tif (!is_wp_error($att)) {\n\t\t$url = wp_get_attachment_url($att);\n\t\t$orig = wp_get_original_image_url($att);\n\t\t$img = '<!-- wp:image {\"id\":' . $att . ',\"sizeSlug\":\"full\",\"linkDestination\":\"none\"} -->' . \"\\n\" . '<figure class=\"wp-block-image size-full\"><img src=\"' . esc_url($orig ? $orig : $url) . '\" alt=\"\" class=\"wp-image-' . $att . '\"/></figure>' . \"\\n\" . '<!-- /wp:image -->';\n\t\tset_post_thumbnail($post_id, $att);\n\t} else { $img = ''; }\n\t$p = function ($t) { return \"<!-- wp:paragraph -->\\n<p>\" . $t . \"</p>\\n<!-- /wp:paragraph -->\"; };\n\t$content = $p('Desde este sábado, el parque de la plaza tiene un rincón de lectura con bancos, sombra y una estantería de libros para llevar y traer. Lo cuidan los voluntarios de la biblioteca.') . \"\\n\\n\" . $img . \"\\n\\n\" . $p('El rincón abre todos los días de 10:00 a 20:00. Los sábados por la mañana habrá cuentacuentos para los más pequeños.') . \"\\n\\n\" . $p('Puedes dejar los libros que ya hayas leído y llevarte otros. Solo te pedimos que estén en buen estado.');\n\twp_update_post(array('ID' => $post_id, 'post_content' => $content));\n}\n"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "performance-lab"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "webp-uploads"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "wordpress-seo"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "mkdir",
+			"path": "/wordpress/wp-content/plugins/biblioteca-practicas"
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/plugins/biblioteca-practicas/biblioteca-practicas.php",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/codigo/leccion-17/biblioteca-practicas.php"
+			}
+		},
+		{
+			"step": "activatePlugin",
+			"pluginPath": "biblioteca-practicas/biblioteca-practicas.php"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n// Estado al terminar la práctica de la lección 15.\nupdate_option('blog_public', '1');\n$att = current(get_posts(array('post_type' => 'attachment', 'name' => 'img_20261203_101544', 'numberposts' => 1, 'post_status' => 'inherit')));\nif (!$att) { global $wpdb; $id = $wpdb->get_var(\"SELECT ID FROM {$wpdb->posts} WHERE post_type='attachment' AND guid LIKE '%/IMG_20261203_101544%' LIMIT 1\"); $att = $id ? get_post($id) : null; }\nif ($att) {\n\tupdate_post_meta($att->ID, '_wp_attachment_image_alt', 'Estantería de libros en el rincón de lectura del parque');\n\twp_update_post(array('ID' => $att->ID, 'post_title' => 'Rincón de lectura del parque'));\n}\n// Sin asistentes ni redirecciones de Yoast SEO.\ndelete_transient('_yoast_wpseo_activation_redirect');\n$wpseo = get_option('wpseo');\nif (is_array($wpseo)) { $wpseo['should_redirect_after_install_free'] = false; $wpseo['activation_redirect_timestamp_free'] = time(); update_option('wpseo', $wpseo); }\n// Página «Horario» para la lección 17, con el shortcode del plugin de prácticas.\nif (!get_page_by_path('horario', OBJECT, 'page')) {\n\t$c = \"<!-- wp:paragraph -->\\n<p>Consulta cuándo puedes visitarnos.</p>\\n<!-- /wp:paragraph -->\\n\\n<!-- wp:shortcode -->\\n[horario]\\n<!-- /wp:shortcode -->\\n\\n<!-- wp:paragraph -->\\n<p>En agosto abrimos solo por las mañanas.</p>\\n<!-- /wp:paragraph -->\";\n\twp_insert_post(array('import_id' => 1700, 'post_type' => 'page', 'post_title' => 'Horario', 'post_name' => 'horario', 'post_status' => 'publish', 'post_author' => 1, 'post_content' => $c, 'menu_order' => 5));\n}\n// Sin el globo de bienvenida de Performance Lab.\n$vistos = array_filter(explode(',', (string) get_user_meta(1, 'dismissed_wp_pointers', true)));\nupdate_user_meta(1, 'dismissed_wp_pointers', implode(',', array_unique(array_merge($vistos, array_merge(array('perflab-admin-pointer'), function_exists('perflab_get_admin_pointers') ? array_keys(perflab_get_admin_pointers()) : array())))));\n"
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/plugins/biblioteca-practicas/biblioteca-practicas.php",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/codigo/leccion-20/biblioteca-practicas-solucion.php"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n// D. CSS adicional en Estilos (se guarda en los estilos globales del usuario).\n$css = \".horario-biblioteca {\\n\\tlist-style: none;\\n\\tpadding: 1rem 1.5rem;\\n\\tbackground: #F6F7F7;\\n\\tborder-left: 4px solid #3858E9;\\n}\\n\\n.horario-biblioteca li {\\n\\tmargin: 0.25rem 0;\\n}\\n\\n.aviso-destacado {\\n\\tbackground: #FCF0F1;\\n\\tpadding: 0.75rem 1rem;\\n\\tborder-radius: 6px;\\n}\";\n$estilos = WP_Theme_JSON_Resolver::get_user_data_from_wp_global_styles(wp_get_theme(), true);\nif (!empty($estilos['ID'])) {\n\t$datos = json_decode($estilos['post_content'], true);\n\tif (!is_array($datos)) { $datos = array(); }\n\t$datos['version'] = 3;\n\t$datos['isGlobalStylesUserThemeJSON'] = true;\n\t$datos['styles']['css'] = $css;\n\twp_update_post(array('ID' => $estilos['ID'], 'post_content' => wp_slash(wp_json_encode($datos))));\n}\n// D y E. Clase en el párrafo y botón con JavaScript en la página «Horario».\n$js = \"<p><button type=\\\"button\\\" id=\\\"boton-horario\\\">Ocultar horario</button></p>\\n<script>\\nconst boton = document.querySelector('#boton-horario');\\nconst lista = document.querySelector('.horario-biblioteca');\\nboton.addEventListener('click', function () {\\n\\tlista.hidden = !lista.hidden;\\n\\tboton.textContent = lista.hidden ? 'Mostrar horario' : 'Ocultar horario';\\n});\\n</script>\";\n$c = \"<!-- wp:paragraph -->\\n<p>Consulta cuándo puedes visitarnos.</p>\\n<!-- /wp:paragraph -->\\n\\n<!-- wp:shortcode -->\\n[horario]\\n<!-- /wp:shortcode -->\\n\\n<!-- wp:html -->\\n\" . $js . \"\\n<!-- /wp:html -->\\n\\n<!-- wp:paragraph {\\\"className\\\":\\\"aviso-destacado\\\"} -->\\n<p class=\\\"aviso-destacado\\\">En agosto abrimos solo por las mañanas.</p>\\n<!-- /wp:paragraph -->\";\nwp_update_post(array('ID' => 1700, 'post_content' => wp_slash($c)));\n"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "query-monitor"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n// Plantilla propia «Página: Horario» (page-horario), como si se hubiera creado en Apariencia › Editor › Plantillas.\n$base = get_block_template('twentytwentyfive//page');\n$aviso = \"<!-- wp:paragraph {\\\"className\\\":\\\"aviso-destacado\\\"} -->\\n<p class=\\\"aviso-destacado\\\">Esta página usa su propia plantilla: <strong>page-horario</strong>.</p>\\n<!-- /wp:paragraph -->\\n\\n\";\n$content = preg_replace('/<!-- wp:post-content/', $aviso . '<!-- wp:post-content', $base->content, 1);\n$id = wp_insert_post(array(\n\t'post_type'    => 'wp_template',\n\t'post_name'    => 'page-horario',\n\t'post_title'   => 'Página: Horario',\n\t'post_excerpt' => 'Plantilla propia de la página Horario.',\n\t'post_status'  => 'publish',\n\t'post_author'  => 1,\n\t'post_content' => $content,\n));\nwp_set_object_terms($id, 'twentytwentyfive', 'wp_theme');\n"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nwp_set_current_user(1);\n// Lección 20: más noticias para practicar consultas, con imagen destacada.\nglobal $wpdb;\n$adj = function ($n) use ($wpdb) {\n\treturn (int) $wpdb->get_var($wpdb->prepare(\"SELECT ID FROM {$wpdb->posts} WHERE post_type='attachment' AND guid LIKE %s ORDER BY ID LIMIT 1\", '%/' . $n . '%'));\n};\n$noticias = get_category_by_slug('noticias');\n$nuevas = array(\n\tarray('Cerramos el 8 de diciembre por festivo', '2026-12-04 09:30:00', 'El martes 8 de diciembre la biblioteca permanecerá cerrada. Puedes devolver los libros en el buzón de la entrada.', ''),\n\tarray('Llegan 200 libros nuevos a la sala infantil', '2026-12-07 11:00:00', 'Álbumes ilustrados, primeros lectores y cómics: la sala infantil estrena 200 libros. Ya se pueden reservar en el mostrador.', 'estanteria-novedades'),\n\tarray('La sala de estudio abre hasta las 22:00 en enero', '2026-12-09 17:00:00', 'Durante los exámenes de enero, la sala de estudio amplía su horario de lunes a viernes hasta las 22:00.', 'fachada-biblioteca'),\n);\nforeach ($nuevas as $n) {\n\tif (get_posts(array('title' => $n[0], 'post_type' => 'post', 'numberposts' => 1))) { continue; }\n\t$id = wp_insert_post(array(\n\t\t'post_title' => $n[0], 'post_status' => 'publish', 'post_date' => $n[1], 'post_author' => 1,\n\t\t'post_content' => '<!-- wp:paragraph --><p>' . $n[2] . '</p><!-- /wp:paragraph -->',\n\t\t'post_category' => $noticias ? array($noticias->term_id) : array(),\n\t));\n\tif ($n[3] && ($img = $adj($n[3]))) { set_post_thumbnail($id, $img); }\n}\n// Página «Novedades» con el shortcode que el alumnado escribe en la práctica.\nif (!get_page_by_path('novedades')) {\n\twp_insert_post(array(\n\t\t'post_type' => 'page', 'post_status' => 'publish', 'post_title' => 'Novedades', 'post_name' => 'novedades', 'post_author' => 1, 'menu_order' => 5,\n\t\t'post_content' => \"<!-- wp:paragraph -->\\n<p>Las últimas noticias de la Biblioteca del barrio:</p>\\n<!-- /wp:paragraph -->\\n\\n<!-- wp:shortcode -->\\n[ultimas_noticias]\\n<!-- /wp:shortcode -->\",\n\t));\n}\n"
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/admin.php';\nrequire_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';\n// Instala las traducciones pendientes (Query Monitor en español).\nwp_clean_update_cache();\nwp_update_plugins();\nwp_update_themes();\n$upgrader = new Language_Pack_Upgrader( new Automatic_Upgrader_Skin() );\n$upgrader->bulk_upgrade();\n"
+		}
+	],
+	"features": {
+		"networking": true
+	}
+}

@@ -61,10 +61,11 @@ Cada lección tiene tres materiales:
 | 17 | [PHP, HTML, CSS y JavaScript aplicados a WordPress](lecciones/17-php-html-css-js/) | [Presentación](lecciones/17-php-html-css-js/presentacion.pdf) · [Chuleta](lecciones/17-php-html-css-js/chuleta.pdf) |
 | 18 | [Arquitectura: carpetas, base de datos y jerarquía de plantillas](lecciones/18-arquitectura-y-plantillas/) | [Presentación](lecciones/18-arquitectura-y-plantillas/presentacion.pdf) · [Chuleta](lecciones/18-arquitectura-y-plantillas/chuleta.pdf) |
 | 19 | [Hooks: acciones y filtros](lecciones/19-hooks-acciones-y-filtros/) | [Presentación](lecciones/19-hooks-acciones-y-filtros/presentacion.pdf) · [Chuleta](lecciones/19-hooks-acciones-y-filtros/chuleta.pdf) |
+| 20 | [The Loop y WP_Query](lecciones/20-the-loop-y-wp-query/) | [Presentación](lecciones/20-the-loop-y-wp-query/presentacion.pdf) · [Chuleta](lecciones/20-the-loop-y-wp-query/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 5 · Fundamentos para desarrollar** (lecciones 20 y 21)
+- **Bloque 5 · Fundamentos para desarrollar** (lección 21)
 - **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
