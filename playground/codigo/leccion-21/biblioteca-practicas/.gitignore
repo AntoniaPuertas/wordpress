@@ -1,0 +1,11 @@
+# Dependencias de npm: se reinstalan con «npm install».
+node_modules/
+
+# Ajustes locales de wp-env que no se comparten.
+.wp-env.override.json
+
+# Archivos del sistema operativo y del editor.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

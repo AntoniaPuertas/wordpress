@@ -1,0 +1,16 @@
+{
+	"name": "biblioteca-practicas",
+	"version": "1.4.0",
+	"private": true,
+	"description": "Plugin de prácticas del Tutorial de WordPress (lección 21: WP-CLI, wp-env, Node/npm y Git).",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"start": "wp-env start",
+		"start:sin-docker": "wp-env start --runtime=playground",
+		"stop": "wp-env stop",
+		"wp": "wp-env run cli wp"
+	},
+	"devDependencies": {
+		"@wordpress/env": "^12.3.0"
+	}
+}
