@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"styles": {
+		"elements": {
+			"link": {
+				"color": {
+					"text": "#3858E9"
+				},
+				":hover": {
+					"color": {
+						"text": "#1D2327"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "#3858E9"
+						}
+					}
+				}
+			}
+		}
+	}
+}

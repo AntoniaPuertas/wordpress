@@ -64,9 +64,15 @@ Cada lección tiene tres materiales:
 | 20 | [The Loop y WP_Query](lecciones/20-the-loop-y-wp-query/) | [Presentación](lecciones/20-the-loop-y-wp-query/presentacion.pdf) · [Chuleta](lecciones/20-the-loop-y-wp-query/chuleta.pdf) |
 | 21 | [Herramientas: WP-CLI, wp-env, Node/npm y Git](lecciones/21-herramientas-de-desarrollo/) | [Presentación](lecciones/21-herramientas-de-desarrollo/presentacion.pdf) · [Chuleta](lecciones/21-herramientas-de-desarrollo/chuleta.pdf) |
 
+### Bloque 6 · Crear plantillas (temas)
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 22 | [Tema hijo](lecciones/22-tema-hijo/) | [Presentación](lecciones/22-tema-hijo/presentacion.pdf) · [Chuleta](lecciones/22-tema-hijo/chuleta.pdf) |
+
 ### Próximamente
 
-- **Bloque 6 · Crear plantillas (temas)** (lecciones 22 a 27)
+- **Bloque 6 · Crear plantillas (temas)** (lecciones 23 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
 El temario completo está en [guion.md](guion.md).

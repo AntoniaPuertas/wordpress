@@ -1,0 +1,37 @@
+/*
+Theme Name:   Biblioteca
+Theme URI:    https://github.com/AntoniaPuertas/wordpress
+Description:  Tema hijo de Twenty Twenty-Five para la Biblioteca del barrio. Lección 22 del tutorial de WordPress.
+Author:       Biblioteca del barrio
+Template:     twentytwentyfive
+Version:      1.0.0
+Requires at least: 6.7
+Tested up to: 7.2
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  biblioteca
+*/
+
+/* Estilos que antes estaban en «CSS adicional» del editor (base de datos). */
+.horario-biblioteca {
+	list-style: none;
+	padding: 1rem 1.5rem;
+	background: #F6F7F7;
+	border-left: 4px solid #3858E9;
+}
+
+.horario-biblioteca li {
+	margin: 0.25rem 0;
+}
+
+.aviso-destacado {
+	background: #FCF0F1;
+	padding: 0.75rem 1rem;
+	border-radius: 6px;
+}
+
+/* Nuevo en el tema hijo: el pie con una línea azul arriba. */
+.pie-biblioteca {
+	border-top: 4px solid #3858E9;
+}
