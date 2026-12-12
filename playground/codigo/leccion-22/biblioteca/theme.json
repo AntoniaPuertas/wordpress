@@ -13,6 +13,17 @@
 					}
 				}
 			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"elements": {
+					"link": {
+						"color": {
+							"text": "#3858E9"
+						}
+					}
+				}
+			}
 		}
 	}
 }
