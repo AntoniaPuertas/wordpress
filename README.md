@@ -69,10 +69,11 @@ Cada lección tiene tres materiales:
 | N.º | Lección | Materiales |
 | --- | --- | --- |
 | 22 | [Tema hijo](lecciones/22-tema-hijo/) | [Presentación](lecciones/22-tema-hijo/presentacion.pdf) · [Chuleta](lecciones/22-tema-hijo/chuleta.pdf) |
+| 23 | [Tema de bloques desde cero](lecciones/23-tema-de-bloques-desde-cero/) | [Presentación](lecciones/23-tema-de-bloques-desde-cero/presentacion.pdf) · [Chuleta](lecciones/23-tema-de-bloques-desde-cero/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 6 · Crear plantillas (temas)** (lecciones 23 a 27)
+- **Bloque 6 · Crear plantillas (temas)** (lecciones 24 a 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
 El temario completo está en [guion.md](guion.md).
