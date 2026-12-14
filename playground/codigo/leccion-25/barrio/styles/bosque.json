@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Bosque",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "papel",
+					"name": "Papel",
+					"color": "#F4F7F2"
+				},
+				{
+					"slug": "tinta",
+					"name": "Tinta",
+					"color": "#1D2327"
+				},
+				{
+					"slug": "azul",
+					"name": "Azul",
+					"color": "#1E7A46"
+				},
+				{
+					"slug": "rojo",
+					"name": "Rojo",
+					"color": "#D63638"
+				},
+				{
+					"slug": "gris",
+					"name": "Gris",
+					"color": "#50575E"
+				},
+				{
+					"slug": "blanco",
+					"name": "Blanco",
+					"color": "#FFFFFF"
+				}
+			]
+		}
+	}
+}
