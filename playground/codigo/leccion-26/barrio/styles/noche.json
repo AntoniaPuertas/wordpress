@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Noche",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "papel",
+					"name": "Papel",
+					"color": "#14181B"
+				},
+				{
+					"slug": "tinta",
+					"name": "Tinta",
+					"color": "#F0F0F1"
+				},
+				{
+					"slug": "azul",
+					"name": "Azul",
+					"color": "#8FA0FF"
+				},
+				{
+					"slug": "rojo",
+					"name": "Rojo",
+					"color": "#F86368"
+				},
+				{
+					"slug": "gris",
+					"name": "Gris",
+					"color": "#A7AAAD"
+				},
+				{
+					"slug": "blanco",
+					"name": "Blanco",
+					"color": "#1D2327"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"lineHeight": "1.7"
+		},
+		"elements": {
+			"link": {
+				"typography": {
+					"textDecoration": "none"
+				}
+			}
+		}
+	}
+}

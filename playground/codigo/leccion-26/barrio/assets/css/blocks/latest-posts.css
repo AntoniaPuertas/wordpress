@@ -1,0 +1,17 @@
+/* Solo se carga en las páginas que tienen el bloque Últimas entradas. */
+.wp-block-latest-posts.wp-block-latest-posts__list {
+	padding: 0;
+	list-style: none;
+}
+
+.wp-block-latest-posts__list > li {
+	margin: 0 0 1rem;
+	padding: 1rem 1.25rem;
+	background: var(--wp--preset--color--blanco);
+	border-left: 4px solid var(--wp--preset--color--azul);
+	border-radius: 0 6px 6px 0;
+}
+
+.wp-block-latest-posts__post-title {
+	font-weight: 600;
+}

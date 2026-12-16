@@ -72,10 +72,11 @@ Cada lección tiene tres materiales:
 | 23 | [Tema de bloques desde cero](lecciones/23-tema-de-bloques-desde-cero/) | [Presentación](lecciones/23-tema-de-bloques-desde-cero/presentacion.pdf) · [Chuleta](lecciones/23-tema-de-bloques-desde-cero/chuleta.pdf) |
 | 24 | [Plantillas y partes de plantilla](lecciones/24-plantillas-y-partes-de-plantilla/) | [Presentación](lecciones/24-plantillas-y-partes-de-plantilla/presentacion.pdf) · [Chuleta](lecciones/24-plantillas-y-partes-de-plantilla/chuleta.pdf) |
 | 25 | [Patrones propios y variaciones de estilo](lecciones/25-patrones-y-variaciones-de-estilo/) | [Presentación](lecciones/25-patrones-y-variaciones-de-estilo/presentacion.pdf) · [Chuleta](lecciones/25-patrones-y-variaciones-de-estilo/chuleta.pdf) |
+| 26 | [functions.php: scripts, estilos y soportes del tema](lecciones/26-functions-php/) | [Presentación](lecciones/26-functions-php/presentacion.pdf) · [Chuleta](lecciones/26-functions-php/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 6 · Crear plantillas (temas)** (lecciones 26 a 27)
+- **Bloque 6 · Crear plantillas (temas)** (lección 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
 El temario completo está en [guion.md](guion.md).

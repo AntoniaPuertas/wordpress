@@ -1,0 +1,128 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
+		"layout": {
+			"contentSize": "680px",
+			"wideSize": "1100px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "papel", "name": "Papel", "color": "#F6F7F7" },
+				{ "slug": "tinta", "name": "Tinta", "color": "#1D2327" },
+				{ "slug": "azul", "name": "Azul", "color": "#3858E9" },
+				{ "slug": "rojo", "name": "Rojo", "color": "#D63638" },
+				{ "slug": "gris", "name": "Gris", "color": "#50575E" },
+				{ "slug": "blanco", "name": "Blanco", "color": "#FFFFFF" }
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "inter",
+					"name": "Inter",
+					"fontFamily": "Inter, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Inter", "fontWeight": "400", "fontStyle": "normal", "src": [ "file:./assets/fonts/inter-latin-400-normal.woff2" ] },
+						{ "fontFamily": "Inter", "fontWeight": "600", "fontStyle": "normal", "src": [ "file:./assets/fonts/inter-latin-600-normal.woff2" ] },
+						{ "fontFamily": "Inter", "fontWeight": "700", "fontStyle": "normal", "src": [ "file:./assets/fonts/inter-latin-700-normal.woff2" ] }
+					]
+				},
+				{
+					"slug": "space-grotesk",
+					"name": "Space Grotesk",
+					"fontFamily": "\"Space Grotesk\", sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Space Grotesk", "fontWeight": "300 700", "fontStyle": "normal", "src": [ "file:./assets/fonts/space-grotesk-latin-wght-normal.woff2" ] }
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "pequena", "name": "Pequeña", "size": "0.875rem", "fluid": false },
+				{ "slug": "normal", "name": "Normal", "size": "1.125rem", "fluid": false },
+				{ "slug": "grande", "name": "Grande", "size": "1.5rem", "fluid": { "min": "1.25rem", "max": "1.5rem" } },
+				{ "slug": "enorme", "name": "Enorme", "size": "2.75rem", "fluid": { "min": "2rem", "max": "2.75rem" } }
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{ "slug": "20", "name": "XS", "size": "0.5rem" },
+				{ "slug": "30", "name": "S", "size": "1rem" },
+				{ "slug": "40", "name": "M", "size": "1.5rem" },
+				{ "slug": "50", "name": "L", "size": "2.5rem" },
+				{ "slug": "60", "name": "XL", "size": "4rem" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var:preset|color|papel",
+			"text": "var:preset|color|tinta"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|inter",
+			"fontSize": "var:preset|font-size|normal",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"blockGap": "1.5rem",
+			"padding": {
+				"left": "var:preset|spacing|40",
+				"right": "var:preset|spacing|40"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var:preset|color|azul" },
+				":hover": { "color": { "text": "var:preset|color|tinta" } }
+			},
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|space-grotesk",
+					"fontWeight": "700",
+					"lineHeight": "1.15"
+				}
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|enorme" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|grande" } },
+			"button": {
+				"color": {
+					"background": "var:preset|color|azul",
+					"text": "var:preset|color|blanco"
+				},
+				"border": { "radius": "6px" },
+				":hover": { "color": { "background": "var:preset|color|tinta" } }
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|space-grotesk",
+					"fontSize": "var:preset|font-size|grande",
+					"fontWeight": "700"
+				},
+				"elements": {
+					"link": { "color": { "text": "var:preset|color|tinta" } }
+				}
+			},
+			"core/post-date": {
+				"color": { "text": "var:preset|color|gris" },
+				"typography": { "fontSize": "var:preset|font-size|pequena" }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Cabecera", "area": "header" },
+		{ "name": "footer", "title": "Pie de página", "area": "footer" }
+	],
+	"customTemplates": [
+		{ "name": "pagina-sin-titulo", "title": "Página sin título", "postTypes": [ "page" ] }
+	]
+}

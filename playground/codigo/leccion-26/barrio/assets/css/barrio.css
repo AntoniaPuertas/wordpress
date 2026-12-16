@@ -1,0 +1,46 @@
+/* Estilos de Barrio que theme.json no puede expresar. Usan los colores del tema
+   con var(--wp--preset--color--…), así que cambian con las variaciones de estilo. */
+
+/* La lista del shortcode [horario] (lección 17). */
+.horario-biblioteca {
+	box-sizing: border-box;
+	padding: 1rem 1.5rem;
+	list-style: none;
+	background: var(--wp--preset--color--blanco);
+	border-left: 4px solid var(--wp--preset--color--azul);
+}
+
+/* Los avisos con la clase «aviso-destacado» (lecciones 17 y 19). */
+.aviso-destacado {
+	box-sizing: border-box;
+	padding: 0.75rem 1rem;
+	background: var(--wp--preset--color--blanco);
+	border: 1px solid var(--wp--preset--color--rojo);
+	border-radius: 6px;
+}
+
+/* El botón que crea assets/js/volver-arriba.js. */
+.volver-arriba {
+	position: fixed;
+	right: 1.5rem;
+	bottom: 1.5rem;
+	z-index: 10;
+	padding: 0.75rem 1.25rem;
+	font: inherit;
+	font-size: var(--wp--preset--font-size--pequena);
+	font-weight: 600;
+	color: var(--wp--preset--color--blanco);
+	background: var(--wp--preset--color--azul);
+	border: 2px solid var(--wp--preset--color--blanco);
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+.volver-arriba[hidden] {
+	display: none;
+}
+
+.volver-arriba:focus-visible {
+	outline: 3px solid var(--wp--preset--color--rojo);
+	outline-offset: 2px;
+}

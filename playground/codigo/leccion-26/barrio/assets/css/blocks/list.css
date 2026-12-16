@@ -1,0 +1,11 @@
+/* Solo se carga en las páginas que tienen el bloque Lista.
+   Estilo «Con marcas»: se elige en el panel Estilos del bloque. */
+.wp-block-list.is-style-con-marcas {
+	padding-left: 1.5rem;
+	list-style: "✓  ";
+}
+
+.wp-block-list.is-style-con-marcas li::marker {
+	font-weight: 700;
+	color: var(--wp--preset--color--azul);
+}
