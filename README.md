@@ -73,10 +73,10 @@ Cada lección tiene tres materiales:
 | 24 | [Plantillas y partes de plantilla](lecciones/24-plantillas-y-partes-de-plantilla/) | [Presentación](lecciones/24-plantillas-y-partes-de-plantilla/presentacion.pdf) · [Chuleta](lecciones/24-plantillas-y-partes-de-plantilla/chuleta.pdf) |
 | 25 | [Patrones propios y variaciones de estilo](lecciones/25-patrones-y-variaciones-de-estilo/) | [Presentación](lecciones/25-patrones-y-variaciones-de-estilo/presentacion.pdf) · [Chuleta](lecciones/25-patrones-y-variaciones-de-estilo/chuleta.pdf) |
 | 26 | [functions.php: scripts, estilos y soportes del tema](lecciones/26-functions-php/) | [Presentación](lecciones/26-functions-php/presentacion.pdf) · [Chuleta](lecciones/26-functions-php/chuleta.pdf) |
+| 27 | [Proyecto: tema completo y distribuible](lecciones/27-proyecto-tema-distribuible/) | [Presentación](lecciones/27-proyecto-tema-distribuible/presentacion.pdf) · [Chuleta](lecciones/27-proyecto-tema-distribuible/chuleta.pdf) · [barrio-1.0.0.zip](codigo/barrio-1.0.0.zip) |
 
 ### Próximamente
 
-- **Bloque 6 · Crear plantillas (temas)** (lección 27)
 - **Bloque 7 · Crear plugins** (lecciones 28 a 36)
 
 El temario completo está en [guion.md](guion.md).

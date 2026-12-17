@@ -1,6 +1,8 @@
 # Código del curso
 
-Esta carpeta contendrá el código del plugin del bloque 7:
+- [barrio-1.0.0.zip](barrio-1.0.0.zip): el tema «Barrio» terminado en la lección 27, listo para instalar en **Apariencia › Temas › Añadir tema › Subir tema**.
+
+Aquí estará también el código del plugin del bloque 7:
 
 - `plugin-curso/`: el plugin que se construye en el bloque 7 (lecciones 28 a 36).
 

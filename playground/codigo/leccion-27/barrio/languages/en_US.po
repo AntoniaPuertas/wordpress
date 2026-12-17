@@ -1,0 +1,361 @@
+# Copyright (C) 2026 Biblioteca del barrio
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Barrio 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/AntoniaPuertas/wordpress/issues\n"
+"POT-Creation-Date: 2026-12-17T08:44:42+00:00\n"
+"PO-Revision-Date: 2026-12-17 10:00+0100\n"
+"Last-Translator: AntoniaPuertas\n"
+"Language-Team: English (United States)\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: barrio\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Barrio"
+msgstr "Barrio"
+
+#. Theme URI of the theme
+#: style.css:3 style.css:5
+msgid "https://github.com/AntoniaPuertas/wordpress"
+msgstr "https://github.com/AntoniaPuertas/wordpress"
+
+#. Description of the theme
+#: style.css:6
+msgid "Tema de bloques sencillo y legible, pensado para bibliotecas, asociaciones y centros de barrio. Incluye patrones, dos variaciones de estilo (Noche y Bosque) y fuentes locales."
+msgstr "A simple, readable block theme for libraries, associations and community centers. Includes patterns, two style variations (Night and Forest) and local fonts."
+
+#. Author of the theme
+#: style.css:4
+msgid "Biblioteca del barrio"
+msgstr "Neighborhood Library"
+
+#: functions.php:63
+msgid "Volver arriba"
+msgstr "Back to top"
+
+#: functions.php:93
+msgid "Con marcas"
+msgstr "Checkmarks"
+
+#: functions.php:106
+msgid "Biblioteca"
+msgstr "Library"
+
+#: functions.php:107
+msgid "Patrones del tema Barrio."
+msgstr "Patterns from the Barrio theme."
+
+#: patterns/franja-azul.php:3
+msgctxt "Pattern title"
+msgid "Franja azul con botón"
+msgstr "Blue banner with button"
+
+#: patterns/franja-azul.php:7
+msgctxt "Pattern description"
+msgid "Franja azul a todo el ancho con un titular, un párrafo y un botón."
+msgstr "Full-width blue banner with a heading, a paragraph and a button."
+
+#: patterns/franja-azul.php:13
+msgid "Escribe aquí el titular"
+msgstr "Write your heading here"
+
+#: patterns/franja-azul.php:17
+msgid "Una o dos frases que expliquen la actividad o el servicio."
+msgstr "One or two sentences about the activity or service."
+
+#: patterns/franja-azul.php:22
+msgid "Más información"
+msgstr "Learn more"
+
+#: patterns/horario.php:3
+msgctxt "Pattern title"
+msgid "Horario de la biblioteca"
+msgstr "Library opening hours"
+
+#: patterns/horario.php:7
+msgctxt "Pattern description"
+msgid "Caja oscura con el horario de apertura de la biblioteca."
+msgstr "Dark box with the library opening hours."
+
+#: patterns/horario.php:12
+msgid "Horario"
+msgstr "Opening hours"
+
+#: patterns/horario.php:17
+msgid "Lunes a viernes: de 9:00 a 20:00"
+msgstr "Monday to Friday: 9 am to 8 pm"
+
+#: patterns/horario.php:21
+msgid "Sábados: de 10:00 a 14:00"
+msgstr "Saturday: 10 am to 2 pm"
+
+#: patterns/horario.php:25
+msgid "Domingos y festivos: cerrado"
+msgstr "Sundays and holidays: closed"
+
+#: patterns/oculto-404.php:3
+msgctxt "Pattern title"
+msgid "Página no encontrada"
+msgstr "Page not found"
+
+#: patterns/oculto-404.php:6
+msgctxt "Pattern description"
+msgid "Mensaje de la plantilla 404."
+msgstr "Message for the 404 template."
+
+#: patterns/oculto-404.php:10
+msgid "Esta página no existe"
+msgstr "This page does not exist"
+
+#: patterns/oculto-404.php:14
+msgid "Puede que la dirección esté mal escrita o que la página se haya movido. Prueba a buscarla:"
+msgstr "The address may be misspelled, or the page may have moved. Try searching for it:"
+
+#: patterns/oculto-buscador.php:3
+msgctxt "Pattern title"
+msgid "Buscador"
+msgstr "Search box"
+
+#: patterns/oculto-buscador.php:6
+msgctxt "Pattern description"
+msgid "Caja de búsqueda de las plantillas Búsqueda y 404."
+msgstr "Search box for the Search and 404 templates."
+
+#: patterns/oculto-buscador.php:9
+msgctxt "etiqueta del buscador"
+msgid "Buscar"
+msgstr "Search"
+
+#: patterns/oculto-buscador.php:9
+msgctxt "botón del buscador"
+msgid "Buscar"
+msgstr "Search"
+
+#: patterns/oculto-extracto.php:3
+msgctxt "Pattern title"
+msgid "Extracto con enlace"
+msgstr "Excerpt with link"
+
+#: patterns/oculto-extracto.php:6
+msgctxt "Pattern description"
+msgid "Extracto de una entrada con el enlace para seguir leyendo."
+msgstr "Post excerpt with a link to keep reading."
+
+#: patterns/oculto-extracto.php:9
+msgid "Seguir leyendo"
+msgstr "Continue reading"
+
+#: patterns/oculto-navegacion-entradas.php:3
+msgctxt "Pattern title"
+msgid "Entrada anterior y siguiente"
+msgstr "Previous and next post"
+
+#: patterns/oculto-navegacion-entradas.php:6
+msgctxt "Pattern description"
+msgid "Enlaces a la entrada anterior y a la siguiente."
+msgstr "Links to the previous and next posts."
+
+#: patterns/oculto-navegacion-entradas.php:10
+msgid "Anterior"
+msgstr "Previous"
+
+#: patterns/oculto-navegacion-entradas.php:11
+msgid "Siguiente"
+msgstr "Next"
+
+#: patterns/oculto-sin-resultados.php:3
+msgctxt "Pattern title"
+msgid "Sin resultados"
+msgstr "No results"
+
+#: patterns/oculto-sin-resultados.php:6
+msgctxt "Pattern description"
+msgid "Mensaje de las listas de entradas cuando no hay nada que mostrar."
+msgstr "Message for post lists when there is nothing to show."
+
+#: patterns/oculto-sin-resultados.php:10
+msgid "No hemos encontrado nada. Prueba con otras palabras o vuelve a la portada."
+msgstr "We could not find anything. Try other words or go back to the home page."
+
+#: patterns/pagina-actividad.php:3
+msgctxt "Pattern title"
+msgid "Página de una actividad"
+msgstr "Activity page"
+
+#: patterns/pagina-actividad.php:9
+msgctxt "Pattern description"
+msgid "Estructura para una página nueva de actividad: qué es, cuándo y dónde, y cómo apuntarse."
+msgstr "Layout for a new activity page: what it is, when and where, and how to sign up."
+
+#: patterns/pagina-actividad.php:13
+msgid "Qué vamos a hacer"
+msgstr "What we will do"
+
+#: patterns/pagina-actividad.php:17
+msgid "Cuenta en dos o tres frases en qué consiste la actividad y a quién va dirigida."
+msgstr "Explain in two or three sentences what the activity is and who it is for."
+
+#: patterns/pagina-actividad.php:21
+msgid "Cuándo y dónde"
+msgstr "When and where"
+
+#: patterns/pagina-actividad.php:26
+msgid "Día: "
+msgstr "Date: "
+
+#: patterns/pagina-actividad.php:30
+msgid "Hora: "
+msgstr "Time: "
+
+#: patterns/pagina-actividad.php:34
+msgid "Sala: "
+msgstr "Room: "
+
+#: patterns/pagina-actividad.php:39
+msgid "Cómo apuntarse"
+msgstr "How to sign up"
+
+#: patterns/pagina-actividad.php:43
+msgid "Pásate por el mostrador o escríbenos. Las plazas son limitadas."
+msgstr "Come to the front desk or write to us. Places are limited."
+
+#: patterns/pagina-actividad.php:48
+msgid "Escríbenos"
+msgstr "Write to us"
+
+#: patterns/pie.php:3
+msgctxt "Pattern title"
+msgid "Pie con los datos del sitio"
+msgstr "Footer with site details"
+
+#: patterns/pie.php:7
+msgctxt "Pattern description"
+msgid "Fila del pie con el nombre y la descripción del sitio y el año actual. Se usa en parts/footer.html."
+msgstr "Footer row with the site title, tagline and current year. Used in parts/footer.html."
+
+#. translators: 1: año actual, 2: nombre del sitio.
+#: patterns/pie.php:19
+#, php-format
+msgid "© %1$s %2$s"
+msgstr "© %1$s %2$s"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Papel"
+msgstr "Paper"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Tinta"
+msgstr "Ink"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Azul"
+msgstr "Blue"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Rojo"
+msgstr "Red"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Gris"
+msgstr "Gray"
+
+#: theme.json styles/bosque.json styles/noche.json
+msgctxt "Color name"
+msgid "Blanco"
+msgstr "White"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Space Grotesk"
+msgstr "Space Grotesk"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Pequeña"
+msgstr "Small"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Grande"
+msgstr "Large"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Enorme"
+msgstr "Huge"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr "XS"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr "S"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr "M"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr "L"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr "XL"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Cabecera"
+msgstr "Header"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Pie de página"
+msgstr "Footer"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Página sin título"
+msgstr "Page without title"
+
+#: styles/bosque.json
+msgctxt "Style variation name"
+msgid "Bosque"
+msgstr "Forest"
+
+#: styles/noche.json
+msgctxt "Style variation name"
+msgid "Noche"
+msgstr "Night"
+
+#: styles/secciones/oscura.json
+msgctxt "Style variation name"
+msgid "Sección oscura"
+msgstr "Dark section"
