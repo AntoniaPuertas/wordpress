@@ -75,9 +75,15 @@ Cada lección tiene tres materiales:
 | 26 | [functions.php: scripts, estilos y soportes del tema](lecciones/26-functions-php/) | [Presentación](lecciones/26-functions-php/presentacion.pdf) · [Chuleta](lecciones/26-functions-php/chuleta.pdf) |
 | 27 | [Proyecto: tema completo y distribuible](lecciones/27-proyecto-tema-distribuible/) | [Presentación](lecciones/27-proyecto-tema-distribuible/presentacion.pdf) · [Chuleta](lecciones/27-proyecto-tema-distribuible/chuleta.pdf) · [barrio-1.0.0.zip](codigo/barrio-1.0.0.zip) |
 
+### Bloque 7 · Crear plugins
+
+| N.º | Lección | Materiales |
+| --- | --- | --- |
+| 28 | [Anatomía de un plugin](lecciones/28-anatomia-de-un-plugin/) | [Presentación](lecciones/28-anatomia-de-un-plugin/presentacion.pdf) · [Chuleta](lecciones/28-anatomia-de-un-plugin/chuleta.pdf) |
+
 ### Próximamente
 
-- **Bloque 7 · Crear plugins** (lecciones 28 a 36)
+- **Bloque 7 · Crear plugins** (lecciones 29 a 36)
 
 El temario completo está en [guion.md](guion.md).
 
