@@ -1,0 +1,25 @@
+/* La lista del shortcode [agenda_barrio] en la web. */
+.agenda-barrio {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.agenda-barrio li {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 20px;
+	margin: 0;
+	padding: 14px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.agenda-barrio strong {
+	flex: 0 0 8em;
+	/* El azul del tema Barrio o, si hay otro tema, uno propio. */
+	color: var(--wp--preset--color--azul, #3858e9);
+}
+
+.agenda-barrio span {
+	margin-left: auto;
+}

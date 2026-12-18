@@ -1,0 +1,25 @@
+/* La caja «Agenda del barrio» del escritorio. */
+.agenda-barrio {
+	margin: 0;
+}
+
+.agenda-barrio li {
+	display: grid;
+	grid-template-columns: 8em 1fr auto;
+	gap: 12px;
+	margin: 0;
+	padding: 10px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.agenda-barrio li:last-child {
+	border-bottom: 0;
+}
+
+.agenda-barrio strong {
+	color: #3858e9;
+}
+
+.agenda-barrio span {
+	color: #50575e;
+}
