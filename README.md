@@ -82,10 +82,11 @@ Cada lección tiene tres materiales:
 | 28 | [Anatomía de un plugin](lecciones/28-anatomia-de-un-plugin/) | [Presentación](lecciones/28-anatomia-de-un-plugin/presentacion.pdf) · [Chuleta](lecciones/28-anatomia-de-un-plugin/chuleta.pdf) |
 | 29 | [Shortcodes y hooks](lecciones/29-shortcodes-y-hooks/) | [Presentación](lecciones/29-shortcodes-y-hooks/presentacion.pdf) · [Chuleta](lecciones/29-shortcodes-y-hooks/chuleta.pdf) |
 | 30 | [Tipos de contenido y taxonomías personalizados](lecciones/30-tipos-de-contenido-y-taxonomias/) | [Presentación](lecciones/30-tipos-de-contenido-y-taxonomias/presentacion.pdf) · [Chuleta](lecciones/30-tipos-de-contenido-y-taxonomias/chuleta.pdf) |
+| 31 | [Página de ajustes y Settings API](lecciones/31-pagina-de-ajustes/) | [Presentación](lecciones/31-pagina-de-ajustes/presentacion.pdf) · [Chuleta](lecciones/31-pagina-de-ajustes/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 7 · Crear plugins** (lecciones 31 a 36)
+- **Bloque 7 · Crear plugins** (lecciones 32 a 36)
 
 El temario completo está en [guion.md](guion.md).
 
