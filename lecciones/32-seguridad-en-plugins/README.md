@@ -209,6 +209,8 @@ $wpdb->get_var(
 3. El resultado: un error.
 4. Qué ha fallado. `OutputNotEscaped` significa «salida sin escapar». El número de línea depende de tu archivo.
 
+> **¿Te sale en español?** Es la misma pantalla. Se llama **Herramientas › Comprobar plugins** y cambian estos nombres: **Check it!** es **¡Pruébalo!**, **Security** es **Seguridad** y **Plugin Repo** es **Repositorio de plugins**. Los códigos, como `OutputNotEscaped`, no se traducen.
+
 **Encontró el escapado, pero no el sello.** Con la categoría **Plugin Repo** marcada sí avisa: `NonceVerification.Recommended`. Y aun así se le escapan cosas: no sabe si has elegido la capacidad correcta. Es una ayuda, no un certificado.
 
 A veces avisa de algo que está bien, como el número que lee nuestro aviso. En ese caso se explica por qué en un comentario y se desactiva la regla **solo en esa línea**:
