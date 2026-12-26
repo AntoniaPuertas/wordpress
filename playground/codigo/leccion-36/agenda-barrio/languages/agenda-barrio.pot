@@ -1,0 +1,329 @@
+# Copyright (C) 2026 Tutorial de WordPress
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T17:32:14+00:00\n"
+"Project-Id-Version: Agenda del barrio 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/agenda-barrio\n"
+"X-Domain: agenda-barrio\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: agenda-barrio.php:3
+#: includes/escritorio.php:18
+msgid "Agenda del barrio"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: agenda-barrio.php:4
+msgid "https://github.com/AntoniaPuertas/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: agenda-barrio.php:5
+msgid "Las próximas actividades de tu asociación, biblioteca o centro, en el escritorio y en tu web."
+msgstr ""
+
+#. Author of the plugin
+#: agenda-barrio.php:9
+msgid "Tutorial de WordPress"
+msgstr ""
+
+#. translators: Formato de fecha de PHP: el día y el mes. Ejemplo: 27 de enero.
+#: includes/actividades.php:106
+msgctxt "formato de fecha corta"
+msgid "j \\d\\e F"
+msgstr ""
+
+#: includes/actividades.php:121
+msgid "Sin fecha"
+msgstr ""
+
+#. translators: Formato de fecha de PHP: el día, el mes y el año. Ejemplo: 27 de enero de 2027.
+#: includes/actividades.php:125
+msgctxt "formato de fecha completa"
+msgid "j \\d\\e F \\d\\e Y"
+msgstr ""
+
+#. translators: %d: la cantidad de actividades que había antes.
+#: includes/ajustes.php:74
+#, php-format
+msgid "La cantidad tiene que estar entre 1 y 20. Se queda en %d. Los demás ajustes se han guardado."
+msgstr ""
+
+#: includes/api.php:26
+msgid "Cuántas actividades, como máximo."
+msgstr ""
+
+#: includes/api.php:33
+msgid "Solo las de este lugar."
+msgstr ""
+
+#: includes/api.php:53
+msgid "El día, como AAAA-MM-DD. Un texto vacío lo quita."
+msgstr ""
+
+#: includes/api.php:71
+#: includes/contenido.php:70
+msgid "El día de la actividad, como AAAA-MM-DD."
+msgstr ""
+
+#: includes/api.php:111
+#: includes/duplicar.php:74
+msgid "Esa actividad no existe."
+msgstr ""
+
+#: includes/api.php:129
+msgid "Escribe una fecha que exista, como 2027-01-27."
+msgstr ""
+
+#: includes/contenido.php:21
+msgid "Lugares"
+msgstr ""
+
+#: includes/contenido.php:22
+#: includes/pantalla-ajustes.php:49
+#: build/agenda/index.js:1
+msgid "Lugar"
+msgstr ""
+
+#: includes/contenido.php:23
+msgid "Todos los lugares"
+msgstr ""
+
+#: includes/contenido.php:24
+msgid "Añadir un lugar"
+msgstr ""
+
+#: includes/contenido.php:25
+msgid "Editar el lugar"
+msgstr ""
+
+#: includes/contenido.php:26
+msgid "Buscar lugares"
+msgstr ""
+
+#: includes/contenido.php:27
+msgid "No hay lugares."
+msgstr ""
+
+#: includes/contenido.php:28
+msgid "Lugar superior"
+msgstr ""
+
+#: includes/contenido.php:42
+msgid "Actividades"
+msgstr ""
+
+#: includes/contenido.php:43
+msgid "Actividad"
+msgstr ""
+
+#: includes/contenido.php:44
+msgid "Agenda"
+msgstr ""
+
+#: includes/contenido.php:45
+msgid "Todas las actividades"
+msgstr ""
+
+#: includes/contenido.php:46
+#: includes/contenido.php:47
+msgid "Añadir actividad"
+msgstr ""
+
+#: includes/contenido.php:48
+msgid "Editar la actividad"
+msgstr ""
+
+#: includes/contenido.php:49
+msgid "Ver la actividad"
+msgstr ""
+
+#: includes/contenido.php:50
+msgid "Buscar actividades"
+msgstr ""
+
+#: includes/contenido.php:51
+msgid "No hay actividades."
+msgstr ""
+
+#: includes/contenido.php:52
+msgid "No hay actividades en la papelera."
+msgstr ""
+
+#. translators: %s: el título de la actividad.
+#: includes/duplicar.php:53
+#, php-format
+msgid "Duplicar «%s»"
+msgstr ""
+
+#: includes/duplicar.php:54
+msgid "Duplicar"
+msgstr ""
+
+#: includes/duplicar.php:79
+msgid "No tienes permiso para duplicar esta actividad."
+msgstr ""
+
+#. translators: %s: el título de la actividad original.
+#: includes/duplicar.php:89
+#, php-format
+msgid "%s (copia)"
+msgstr ""
+
+#. translators: %s: el título de la copia.
+#: includes/duplicar.php:125
+#, php-format
+msgid "Se ha creado el borrador «%s»."
+msgstr ""
+
+#: includes/duplicar.php:127
+msgid "Ponerle día"
+msgstr ""
+
+#: includes/edicion.php:18
+msgid "Fecha de la actividad"
+msgstr ""
+
+#: includes/edicion.php:37
+#: includes/edicion.php:77
+msgid "Día"
+msgstr ""
+
+#. translators: %s: el título de la actividad.
+#: includes/edicion.php:105
+#, php-format
+msgid "Día de «%s»"
+msgstr ""
+
+#: includes/edicion.php:107
+#: assets/js/dia.js:37
+msgid "Guardar"
+msgstr ""
+
+#. translators: %s: cuántas actividades hay.
+#: includes/escritorio.php:41
+#, php-format
+msgid "Hay %s actividad prevista."
+msgid_plural "Hay %s actividades previstas."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/escritorio.php:78
+msgid "Agenda del barrio ya funciona."
+msgstr ""
+
+#: includes/escritorio.php:80
+msgid "Ver las próximas actividades"
+msgstr ""
+
+#. translators: Formato de fecha de PHP: con el día de la semana. Ejemplo: miércoles, 27 de enero de 2027.
+#: includes/ficha.php:27
+msgctxt "formato de fecha con el día de la semana"
+msgid "l, j \\d\\e F \\d\\e Y"
+msgstr ""
+
+#: includes/ficha.php:48
+msgid "Actividad de la agenda"
+msgstr ""
+
+#: includes/ficha.php:49
+msgid "La página de una actividad, sin la fecha de publicación."
+msgstr ""
+
+#: includes/lista.php:22
+#: includes/pantalla-ajustes.php:111
+msgid "No hay actividades previstas."
+msgstr ""
+
+#: includes/pantalla-ajustes.php:18
+msgid "Ajustes de la agenda"
+msgstr ""
+
+#: includes/pantalla-ajustes.php:19
+#: includes/pantalla-ajustes.php:150
+msgid "Ajustes"
+msgstr ""
+
+#: includes/pantalla-ajustes.php:33
+msgid "La lista de actividades"
+msgstr ""
+
+#: includes/pantalla-ajustes.php:40
+msgid "Cantidad"
+msgstr ""
+
+#: includes/pantalla-ajustes.php:57
+msgid "Texto sin actividades"
+msgstr ""
+
+#. translators: %s: el shortcode. No se traduce.
+#: includes/pantalla-ajustes.php:72
+#, php-format
+msgid "Se aplican a la caja del escritorio, al bloque y al shortcode %s."
+msgstr ""
+
+#. translators: «cantidad» es el nombre del atributo: no se traduce.
+#: includes/pantalla-ajustes.php:86
+msgid "De 1 a 20. El atributo «cantidad» del shortcode tiene preferencia."
+msgstr ""
+
+#: includes/pantalla-ajustes.php:99
+msgid "Mostrar el lugar de cada actividad"
+msgstr ""
+
+#: includes/pantalla-ajustes.php:112
+msgid "Lo que se lee cuando la agenda está vacía. Si lo dejas en blanco, se usa el texto de ejemplo."
+msgstr ""
+
+#: assets/js/dia.js:21
+msgid "Guardando…"
+msgstr ""
+
+#: build/agenda/index.js:1
+msgid "Todos"
+msgstr ""
+
+#: build/agenda/index.js:1
+msgid "Qué se muestra"
+msgstr ""
+
+#: build/agenda/index.js:1
+msgid "Título"
+msgstr ""
+
+#: build/agenda/index.js:1
+msgid "Cantidad de actividades"
+msgstr ""
+
+#: build/agenda/block.json
+msgctxt "block title"
+msgid "Agenda del barrio"
+msgstr ""
+
+#: build/agenda/block.json
+msgctxt "block description"
+msgid "Muestra las próximas actividades."
+msgstr ""
+
+#: build/agenda/block.json
+msgctxt "block keyword"
+msgid "actividades"
+msgstr ""
+
+#: build/agenda/block.json
+msgctxt "block keyword"
+msgid "eventos"
+msgstr ""
+
+#: build/agenda/block.json
+msgctxt "block keyword"
+msgid "calendario"
+msgstr ""

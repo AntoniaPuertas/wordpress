@@ -1,0 +1,36 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Tutorial de WordPress: sitio limpio de la lección 36",
+		"description": "Un WordPress vacío, en español, con «Agenda del barrio» 1.0.0 instalado desde su ZIP y nada más. Se abre en Plugins.",
+		"author": "AntoniaPuertas"
+	},
+	"landingPage": "/wp-admin/plugins.php",
+	"preferredVersions": {
+		"php": "8.4",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"steps": [
+		{
+			"step": "login"
+		},
+		{
+			"step": "setSiteLanguage",
+			"language": "es_ES"
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/codigo/agenda-barrio-1.0.0.zip"
+			},
+			"ifAlreadyInstalled": "overwrite",
+			"options": {
+				"activate": true
+			}
+		}
+	]
+}

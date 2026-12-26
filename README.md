@@ -87,12 +87,9 @@ Cada lección tiene tres materiales:
 | 33 | [API REST y endpoints propios](lecciones/33-api-rest-y-endpoints/) | [Presentación](lecciones/33-api-rest-y-endpoints/presentacion.pdf) · [Chuleta](lecciones/33-api-rest-y-endpoints/chuleta.pdf) |
 | 34 | [Bloques con @wordpress/create-block](lecciones/34-bloques-create-block/) | [Presentación](lecciones/34-bloques-create-block/presentacion.pdf) · [Chuleta](lecciones/34-bloques-create-block/chuleta.pdf) |
 | 35 | [Internacionalización](lecciones/35-internacionalizacion/) | [Presentación](lecciones/35-internacionalizacion/presentacion.pdf) · [Chuleta](lecciones/35-internacionalizacion/chuleta.pdf) |
+| 36 | [Proyecto: plugin publicable](lecciones/36-proyecto-plugin-publicable/) | [Presentación](lecciones/36-proyecto-plugin-publicable/presentacion.pdf) · [Chuleta](lecciones/36-proyecto-plugin-publicable/chuleta.pdf) · [agenda-barrio-1.0.0.zip](codigo/agenda-barrio-1.0.0.zip) |
 
-### Próximamente
-
-- **Bloque 7 · Crear plugins** (lección 36)
-
-El temario completo está en [guion.md](guion.md).
+El curso está completo: 36 lecciones. El temario completo está en [guion.md](guion.md).
 
 ## Estructura del repositorio
 
