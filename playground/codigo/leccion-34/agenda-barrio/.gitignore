@@ -1,0 +1,5 @@
+# Se reinstala con «npm install».
+node_modules/
+
+# Lo crea «npm run zip».
+*.zip

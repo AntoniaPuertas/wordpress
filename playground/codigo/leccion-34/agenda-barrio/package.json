@@ -1,0 +1,24 @@
+{
+	"name": "agenda-barrio",
+	"version": "0.7.0",
+	"private": true,
+	"description": "El bloque de Agenda del barrio.",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"start": "wp-scripts start --blocks-manifest",
+		"build": "wp-scripts build --blocks-manifest",
+		"zip": "wp-scripts plugin-zip"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^38.0.1"
+	},
+	"files": [
+		"assets",
+		"build",
+		"includes",
+		"src",
+		"templates",
+		"agenda-barrio.php",
+		"uninstall.php"
+	]
+}

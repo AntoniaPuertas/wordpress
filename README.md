@@ -85,10 +85,11 @@ Cada lección tiene tres materiales:
 | 31 | [Página de ajustes y Settings API](lecciones/31-pagina-de-ajustes/) | [Presentación](lecciones/31-pagina-de-ajustes/presentacion.pdf) · [Chuleta](lecciones/31-pagina-de-ajustes/chuleta.pdf) |
 | 32 | [Seguridad: sanitizar, escapar, nonces y capacidades](lecciones/32-seguridad-en-plugins/) | [Presentación](lecciones/32-seguridad-en-plugins/presentacion.pdf) · [Chuleta](lecciones/32-seguridad-en-plugins/chuleta.pdf) |
 | 33 | [API REST y endpoints propios](lecciones/33-api-rest-y-endpoints/) | [Presentación](lecciones/33-api-rest-y-endpoints/presentacion.pdf) · [Chuleta](lecciones/33-api-rest-y-endpoints/chuleta.pdf) |
+| 34 | [Bloques con @wordpress/create-block](lecciones/34-bloques-create-block/) | [Presentación](lecciones/34-bloques-create-block/presentacion.pdf) · [Chuleta](lecciones/34-bloques-create-block/chuleta.pdf) |
 
 ### Próximamente
 
-- **Bloque 7 · Crear plugins** (lecciones 34 a 36)
+- **Bloque 7 · Crear plugins** (lecciones 35 y 36)
 
 El temario completo está en [guion.md](guion.md).
 
