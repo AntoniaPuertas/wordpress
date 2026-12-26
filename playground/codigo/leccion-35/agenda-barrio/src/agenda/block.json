@@ -1,0 +1,47 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "agenda-barrio/agenda",
+	"version": "0.8.0",
+	"title": "Agenda del barrio",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Muestra las próximas actividades.",
+	"keywords": [ "actividades", "eventos", "calendario" ],
+	"textdomain": "agenda-barrio",
+	"attributes": {
+		"titulo": {
+			"type": "string",
+			"default": ""
+		},
+		"cantidad": {
+			"type": "integer",
+			"default": 3
+		},
+		"lugar": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"example": {
+		"attributes": {
+			"cantidad": 2
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"background": true,
+			"text": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "agenda-barrio",
+	"render": "file:./render.php"
+}
