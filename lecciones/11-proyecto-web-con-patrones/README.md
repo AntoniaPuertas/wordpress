@@ -127,7 +127,7 @@ Publica la página «Inicio». Crea también una página vacía llamada «Notici
 
 ![Portada terminada](img/09-portada.png)
 
-1. El tema muestra el **título** de la página («Inicio») encima del contenido. En una portada sobra: aplica la plantilla personalizada sin título que creaste en el ejercicio de la lección 10.
+1. El tema muestra el **título** de la página («Inicio») encima del contenido. En una portada sobra: aplica la plantilla «Página sin título», que ya trae Twenty Twenty-Five (lo harás en el ejercicio).
 2. La sección de presentación con la fachada.
 3. Eslogan, descripción y botón.
 
@@ -186,7 +186,7 @@ Completa la web de la Biblioteca:
 1. Añade al final de la portada un patrón de **Llamada a la acción** con el horario («Lunes a viernes, de 9:00 a 20:00») y un botón «Cómo llegar» que lleve a Contacto.
 2. Rehaz la página **Quiénes somos** con un patrón de la categoría **Acerca de**.
 3. Rehaz la página **Contacto** con un patrón de la categoría **Contacto** y pon la dirección, el teléfono y el correo de la Biblioteca (inventados).
-4. Quita el título «Inicio» de la portada aplicándole una plantilla sin título (lección 10).
+4. Quita el título «Inicio» de la portada aplicándole la plantilla «Página sin título». Pista: en la portada no se puede cambiar desde el editor.
 5. Añade «Noticias» al menú principal (lección 8) y pasa la lista de comprobación del apartado 6.
 
 <details>
@@ -195,7 +195,7 @@ Completa la web de la Biblioteca:
 - Portada › insertador › Patrones › **Llamada a la acción**: elige uno con encabezado, texto y botón; cambia los textos y enlaza el botón con Contacto.
 - Páginas › Quiénes somos › borra el contenido (o déjalo y añade debajo) › Patrones › **Acerca de**. Adapta textos e imagen y pulsa **Actualizar**.
 - Igual con Contacto y la categoría **Contacto**. Usa datos inventados, como «Calle del Libro, 12» y «biblioteca@example.com».
-- En el editor de la página Inicio › pestaña **Página** › fila **Plantilla** › «Página sin título». Si no la tienes, créala en Apariencia › Editor › Plantillas (lección 10).
+- Páginas › pasa el ratón por Inicio › **Edición rápida** › **Plantilla** › «Página sin título» › **Actualizar**. En WordPress 7.2, la fila Plantilla del editor está desactivada en la página de portada; en las demás páginas sí funciona (lección 10).
 - Apariencia › Editor › Navegación › Menú principal › añade un enlace a la página Noticias. Después revisa la lista punto por punto.
 
 </details>
@@ -226,7 +226,7 @@ Completa la web de la Biblioteca:
 2. En el insertador de bloques (botón +), pestaña Patrones, por categorías o con el buscador.
 3. Seleccionando la imagen y pulsando Reemplazar › Abrir la biblioteca de medios; después eliges la imagen y pulsas Seleccionar.
 4. La Página de inicio (por ejemplo, «Inicio») y la Página de entradas (por ejemplo, «Noticias»).
-5. Asignando a la página una plantilla que no tenga el bloque Título, como la plantilla personalizada sin título de la lección 10.
+5. Asignando a la página una plantilla que no tenga el bloque Título, como «Página sin título» de Twenty Twenty-Five. En la portada se elige desde Páginas › Edición rápida.
 6. Por ejemplo: que no queden textos o imágenes de ejemplo, que todos los enlaces y botones funcionen, que la web se vea bien en móvil, que el menú esté completo y que las imágenes tengan texto alternativo.
 
 </details>

@@ -251,7 +251,7 @@ Abre el sitio de la lección (la Biblioteca al terminar la lección 9, con Twent
 
 10. Abre **Estilos › Ver estilos** y prueba varias variaciones. Quédate con la que más te guste.
 11. En **Tipografía › Conjuntos de fuentes**, elige «Literata & Fira Sans».
-12. En **Bloques y elementos › Enlace**, pulsa **Color** y elige otro color de la paleta.
+12. En **Bloques y elementos › Enlace**, pulsa **Color** y elige otro color de la paleta. Después pulsa **Color** otra vez para cerrarla: si se queda abierta, tapa el botón Guardar del paso siguiente.
 13. Pulsa **Guardar**. Revisa el panel de guardado y confirma.
 
 **Parte E · Revisiones y restablecer**
@@ -272,7 +272,7 @@ La Biblioteca quiere renovar su imagen antes de enero. Hazlo solo con el editor 
 1. Aplica una **variación de color** distinta y elige un **conjunto de fuentes** nuevo.
 2. Haz que **todos los botones** del sitio tengan las esquinas redondeadas, desde Estilos › Bloques y elementos › Botón.
 3. Edita la parte **Pie de página**: cambia el párrafo «Twenty Twenty-Five» por «© 2026 Biblioteca del barrio» y borra los enlaces de ejemplo en inglés del tema.
-4. Crea una plantilla personalizada **«Página sin título»** que no muestre el bloque Título y aplícala a la página Quiénes somos.
+4. Crea una plantilla personalizada **«Página sin título ni imagen»** que no muestre los bloques Título e Imagen destacada y aplícala a la página Quiénes somos. Twenty Twenty-Five ya trae una parecida, «Página sin título».
 5. Usa **Revisiones** para comprobar que se han guardado tus cambios de estilo.
 
 <details>
@@ -281,7 +281,7 @@ La Biblioteca quiere renovar su imagen antes de enero. Hazlo solo con el editor 
 - Estilos › Ver estilos › Variaciones de color. Después, Estilos › Tipografía › Conjuntos de fuentes. Guarda.
 - Estilos › Bloques y elementos › busca «Botón» › Bordes › Radio. Guarda. El cambio afecta a todos los botones que no tengan un estilo local.
 - Patrones › Pie de página › Pie de página (o en una plantilla, selecciona el pie y pulsa Editar original). Edita el párrafo; en la Vista de lista, selecciona los bloques Navegación de ejemplo y elimínalos. Guarda.
-- Plantillas › Añadir plantilla › Plantilla personalizada › «Página sin título» › Contenido de respaldo. Borra el bloque Título y guarda. En Páginas › Quiénes somos › pestaña Página › fila Plantilla › «Página sin título».
+- Plantillas › Añadir plantilla › Plantilla personalizada › «Página sin título ni imagen» › Contenido de respaldo. Borra los bloques Título e Imagen destacada y guarda. En Páginas › Quiénes somos › pestaña Página › fila Plantilla › «Página sin título ni imagen».
 - Estilos › Revisiones: verás una revisión por cada vez que guardaste estilos.
 
 </details>
