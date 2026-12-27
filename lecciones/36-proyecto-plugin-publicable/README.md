@@ -323,7 +323,7 @@ Pide a otra persona que lo instale **sin ayudarla**. Apunta dónde se para: eso 
 
 En la lección 1 preguntábamos qué es WordPress. Ahora sabes crear contenido, diseñar una web, mantenerla, hacer un tema (**Barrio**) y hacer un plugin (**Agenda del barrio**). Por dónde seguir:
 
-- [Learn WordPress](https://learn.wordpress.org/), con cursos gratuitos, también en español.
+- [Learn WordPress](https://learn.wordpress.org/), con cursos gratuitos, casi todos en inglés.
 - [Developer Resources](https://developer.wordpress.org/), los manuales oficiales.
 - La [comunidad en español](https://es.wordpress.org/), con reuniones locales y WordCamps.
 - Traducir un plugin que uses en [translate.wordpress.org](https://translate.wordpress.org/): es una buena primera colaboración.

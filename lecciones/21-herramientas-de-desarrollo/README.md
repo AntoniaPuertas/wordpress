@@ -292,6 +292,8 @@ wp plugin deactivate hello-dolly
 wp plugin delete hello-dolly
 ```
 
+Si la última orden responde *unreachable*, es un fallo de Playground: borra el plugin desde la pantalla **Plugins**. En un hosting funciona.
+
 Entre orden y orden, recarga **Plugins** en el escritorio y mira cómo cambia.
 
 **F. Buscar y reemplazar, sin riesgo.** Imagina que la biblioteca cambia de nombre. Antes de tocar nada, simula:
