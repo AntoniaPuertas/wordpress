@@ -71,4 +71,4 @@
 
 ## Anexos
 
-Glosario, chuletas de WP-CLI y de hooks, y recursos oficiales.
+[Glosario](anexos/A-glosario.md), chuletas de [WP-CLI](anexos/B-wp-cli.md) y de [hooks](anexos/C-hooks.md), y [recursos oficiales](anexos/D-recursos-oficiales.md).

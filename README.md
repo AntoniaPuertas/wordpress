@@ -89,7 +89,16 @@ Cada lección tiene tres materiales:
 | 35 | [Internacionalización](lecciones/35-internacionalizacion/) | [Presentación](lecciones/35-internacionalizacion/presentacion.pdf) · [Chuleta](lecciones/35-internacionalizacion/chuleta.pdf) |
 | 36 | [Proyecto: plugin publicable](lecciones/36-proyecto-plugin-publicable/) | [Presentación](lecciones/36-proyecto-plugin-publicable/presentacion.pdf) · [Chuleta](lecciones/36-proyecto-plugin-publicable/chuleta.pdf) · [agenda-barrio-1.0.0.zip](codigo/agenda-barrio-1.0.0.zip) |
 
-El curso está completo: 36 lecciones. El temario completo está en [guion.md](guion.md).
+### Anexos
+
+| Anexo | Materiales |
+| --- | --- |
+| [A. Glosario](anexos/A-glosario.md) | 92 términos, con la lección donde se explica cada uno |
+| [B. Chuleta de WP-CLI](anexos/B-wp-cli.md) | [PDF](anexos/B-wp-cli.pdf) |
+| [C. Chuleta de hooks](anexos/C-hooks.md) | [PDF](anexos/C-hooks.pdf) |
+| [D. Recursos oficiales](anexos/D-recursos-oficiales.md) | Manuales, cursos, foros y comunidad |
+
+El curso está completo: 36 lecciones y cuatro anexos. El temario completo está en [guion.md](guion.md).
 
 ## Estructura del repositorio
 
@@ -98,6 +107,7 @@ El curso está completo: 36 lecciones. El temario completo está en [guion.md](g
 ├── guion.md           temario completo
 ├── LICENSE.md         licencias del contenido y del código
 ├── lecciones/         una carpeta por lección: README.md, presentacion.pdf, chuleta.pdf e img/
+├── anexos/            glosario, chuletas de WP-CLI y de hooks, y recursos oficiales
 ├── codigo/            el tema y el plugin que se construyen en los bloques 6 y 7
 └── playground/        sitios de práctica preparados para WordPress Playground
 ```
