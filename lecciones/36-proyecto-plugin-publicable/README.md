@@ -242,7 +242,8 @@ svn ci -m "Versión 1.0.0"
 | El plugin va, pero sin estilos o sin bloque | Falta una carpeta en `files` | Añade `assets` o `build` |
 | Se ven los estilos viejos | No has cambiado `AGENDA_BARRIO_VERSION` | Es lo que renueva la caché |
 | Plugin Check dice *Mismatched* | `Stable tag` y `Version` no coinciden | Iguálalos |
-| `wp plugin check` falla con `fclose()` | En Playground a veces pasa la primera vez | Repite, o usa la pantalla |
+| `wp plugin check` falla con `fclose()` | En Playground el comando falla a ratos | Usa la pantalla de Plugin Check |
+| La pantalla de Plugin Check dice *is not valid JSON* | En Playground también puede fallar la primera vez | Pulsa otra vez **Check it!** |
 | *Hidden files are not permitted* | Has metido un `.gitignore` o un `.DS_Store` | Crea el ZIP con las herramientas de la sección 5 |
 
 ## 10. Práctica guiada: Agenda del barrio 1.0.0
