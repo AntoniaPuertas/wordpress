@@ -1,8 +1,10 @@
 # Lección 9: Temas de bloques y temas clásicos; cómo instalar temas
 
-*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-09.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -24,9 +26,9 @@ Un tema es el conjunto de archivos que decide **cómo se ve** tu web: la cabecer
 
 > **Idea clave:** el tema es la ropa, el contenido es la persona. Puedes cambiar de tema todas las veces que quieras y tus entradas siguen ahí. Lo que sí puede cambiar o perderse es lo que depende del tema: menús colocados en sus zonas, widgets, colores o plantillas que personalizaste.
 
-En un sitio solo hay **un tema activo** a la vez, pero puede haber varios instalados. Todos viven en la carpeta `wp-content/themes/` (la verás en el bloque 5). WordPress trae instalado el tema por defecto del año: en la versión 7.1 es **Twenty Twenty-Five**, el que llevamos usando todo el curso.
+En un sitio solo hay **un tema activo** a la vez, pero puede haber varios instalados. Todos viven en la carpeta `wp-content/themes/` (la verás en el bloque 5). WordPress trae instalado un tema por defecto: hasta la versión 7.1 era **Twenty Twenty-Five**, el que llevamos usando todo el curso.
 
-Novedad: WordPress 7.2, previsto para el 8 de diciembre de 2026, estrena un tema por defecto llamado **Ipsum**, el primero en más de 15 años que no lleva el nombre de un año. Las instalaciones nuevas lo traerán activo; los sitios que actualicen conservan su tema.
+Novedad: WordPress 7.2, publicado el 8 de diciembre de 2026, estrena un tema por defecto llamado **Ipsum**, el primero en más de 15 años que no lleva el nombre de un año. Las instalaciones nuevas lo traen activo; los sitios que se actualizan conservan su tema. El sitio de práctica de esta lección usa Twenty Twenty-Five.
 
 ## 2. Temas de bloques y temas clásicos
 
@@ -40,7 +42,7 @@ Hoy conviven dos tipos de tema. Los **temas de bloques** (desde 2022) construyen
 | Menús | Bloque Navegación (lección 8) | Apariencia › Menús y ubicaciones del tema |
 | Barras laterales | Se montan con bloques en la plantilla | Apariencia › Widgets |
 | Estilos | Estilos globales y variaciones (theme.json) | Opciones del Personalizador y CSS adicional |
-| Submenú Apariencia | Temas, Editor, Fuentes | Temas, Diseño, Personalizar, Widgets, Fuentes, Menús… |
+| Submenú Apariencia | Temas, Añadir tema, Editor, Fuentes | Temas, Añadir tema, Diseño, Personalizar, Widgets, Fuentes, Menús… |
 
 La forma más rápida de saber qué tipo de tema tienes activo es mirar el menú **Apariencia**: si ves **Editor**, es un tema de bloques; si ves **Personalizar**, **Widgets** y **Menús**, es clásico. En el directorio, los temas de bloques llevan la característica «Editor del sitio».
 
@@ -75,7 +77,7 @@ Las flechas de la parte superior pasan al tema anterior o siguiente sin cerrar l
 
 ## 4. Instalar un tema desde el directorio
 
-El directorio oficial de WordPress.org reúne miles de temas gratuitos que han pasado una revisión de código y seguridad. Desde el escritorio se consulta sin salir de tu web: **Apariencia › Temas › Añadir tema**.
+El directorio oficial de WordPress.org reúne miles de temas gratuitos que han pasado una revisión de código y seguridad. Desde el escritorio se consulta sin salir de tu web: **Apariencia › Añadir tema** (o con el botón Añadir tema de la pantalla Temas).
 
 *Figura 3. La pantalla Añadir temas.*
 

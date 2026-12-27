@@ -1,8 +1,10 @@
 # Lección 5: Entradas y páginas; categorías y etiquetas
 
-*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-05.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -53,7 +55,7 @@ Al pulsar *Añadir entrada* se abre el **editor de bloques**. Lo veremos a fondo
 1. **Título:** escríbelo arriba. WordPress crea con él el *slug*.
 2. **Contenido:** escribe debajo. Cada párrafo es un bloque.
 3. **Pestaña Entrada:** en la barra lateral están los ajustes del documento. Si no la ves, pulsa el icono de *Ajustes* (arriba a la derecha).
-4. **Estado y Publicar:** quién puede ver la entrada y en qué fecha se publica.
+4. **Estado y Fecha:** quién puede ver la entrada y cuándo se publica.
 5. **Slug:** la parte final de la dirección. Con los enlaces de la lección 4 queda así: `misitio.com/nuevo-horario-de-invierno/`.
 6. **Publicar / Guardar:** en una entrada nueva el botón dice *Publicar*; en una ya publicada, *Guardar*.
 
@@ -63,21 +65,21 @@ Al pulsar *Añadir entrada* se abre el **editor de bloques**. Lo veremos a fondo
 
 ### Estados de publicación
 
-Pulsa el estado en la barra lateral para cambiarlo (1). También puedes protegerla con contraseña (2) o fijarla arriba del blog (3).
+Pulsa la fila **Estado** en la barra lateral para cambiarlo (1). También puedes protegerla con contraseña (2) o fijarla arriba del blog (3).
 
 | Estado | Quién la ve | Cuándo usarlo |
 | --- | --- | --- |
 | Borrador | Solo los usuarios del panel con permiso | Todavía la estás escribiendo |
-| Pendiente | Solo los usuarios del panel con permiso | Un Colaborador la termina y espera a que un Editor la publique |
+| Pendiente de revisión | Solo los usuarios del panel con permiso | Un Colaborador la termina y espera a que un Editor la publique |
 | Privada | Solo administradores y editores | Notas internas |
 | Programada | Nadie hasta la fecha elegida | Se publicará sola en el futuro |
 | Publicada | Todo el mundo | Ya está lista |
 
-![Estado y visibilidad](img/03-estado-visibilidad.png)
+![Menú Estado](img/03-estado-visibilidad.png)
 
-*Figura 3. El menú Estado y visibilidad.*
+*Figura 3. El menú Estado.*
 
-> **Programar:** pulsa la fecha de *Publicar*, elige un día futuro y pulsa *Programar*. Comprueba antes que la zona horaria es la correcta (lección 4).
+> **Programar:** pulsa la fila **Fecha**, elige un día futuro y pulsa *Programar*. Comprueba antes que la zona horaria es la correcta (lección 4).
 
 ## 4. Categorías y etiquetas
 
@@ -257,7 +259,7 @@ Después, créalos en tu sitio. Usa *Editar en lote* para añadir la etiqueta «
 ## Autoevaluación
 
 1. ¿Crearías «Horario de verano 2027» como entrada o como página? ¿Por qué?
-2. ¿Qué diferencia hay entre una entrada *Pendiente* y una *Borrador*?
+2. ¿Qué diferencia hay entre una entrada *Pendiente de revisión* y una *Borrador*?
 3. ¿Qué pasa con las entradas de una categoría si la borras?
 4. ¿Por qué no puedes poner «Noticias» como categoría superior de una etiqueta?
 5. ¿Cómo consigues que la dirección de una página sea `/servicios/wifi-y-ordenadores/`?
@@ -275,5 +277,5 @@ Después, créalos en tu sitio. Usa *Editar en lote* para añadir la etiqueta «
 
 ## Fuentes
 
-- Capturas tomadas en WordPress 7.1.5 (Playground) el 4 de diciembre de 2026.
+- Capturas tomadas en Playground en diciembre de 2026: el editor, en WordPress 7.2; el resto, en la 7.1.5.
 - [Documentación de WordPress: estados de las entradas](https://wordpress.org/documentation/article/post-status/)

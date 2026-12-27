@@ -15,10 +15,6 @@
       "step": "login"
     },
     {
-      "step": "setSiteLanguage",
-      "language": "es_ES"
-    },
-    {
       "step": "installTheme",
       "themeData": {
         "resource": "wordpress.org/themes",
@@ -38,6 +34,10 @@
       "options": {
         "activate": false
       }
+    },
+    {
+      "step": "setSiteLanguage",
+      "language": "es_ES"
     },
     {
       "step": "mkdir",

@@ -1,8 +1,10 @@
 # Lección 6: El editor de bloques: bloques, patrones y bloques sincronizados
 
-*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-06.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -128,11 +130,11 @@ Un patrón sincronizado se reconoce en el editor:
 
 ### Dónde se guardan
 
-Todos tus patrones están en **Apariencia › Editor › Patrones › Mis patrones** (1). Desde ahí puedes crear uno nuevo con **Añadir patrón** (2), editarlos, cambiarles el nombre o borrarlos. Cada tarjeta indica si está sincronizado (3).
+Todos tus patrones están en **Apariencia › Editor › Patrones › Patrones del sitio** (1). Desde ahí puedes crear uno nuevo con **Añadir patrón** (2), editarlos, cambiarles el nombre o borrarlos. Cada tarjeta indica si está sincronizado (3).
 
-![Sección Mis patrones del editor del sitio](img/08-mis-patrones.png)
+![Sección Patrones del sitio del editor del sitio](img/08-mis-patrones.png)
 
-*Figura 8. La sección Mis patrones.*
+*Figura 8. La sección Patrones del sitio.*
 
 ## 6. Práctica guiada
 
@@ -145,7 +147,7 @@ Trabaja sobre el borrador *Programa de actividades de enero*, que preparaste al 
 5. **Crea un patrón sincronizado.** Selecciona la *Cita* «Todas las actividades son gratuitas para las personas socias.», elige **⋮ › Crear patrón**, llámalo *Aviso para socios*, deja **Sincronizado** activado y pulsa **Añadir**. Comprueba que se vuelve morado.
 6. **Guarda el borrador** con **Guardar borrador** y pulsa **Vista previa** para ver el resultado.
 7. **Reutiliza el patrón.** Abre cualquier otra entrada (por ejemplo *Nuevo horario de verano*), escribe `/aviso` en un bloque vacío y elige **Aviso para socios**.
-8. **Comprueba la sincronización.** Ve a **Apariencia › Editor › Patrones › Mis patrones**, abre *Aviso para socios*, cambia el texto a «Todas las actividades son gratuitas para socios y socias.» y guarda. Abre las dos entradas: el cambio aparece en ambas.
+8. **Comprueba la sincronización.** Ve a **Apariencia › Editor › Patrones › Patrones del sitio**, abre *Aviso para socios*, cambia el texto a «Todas las actividades son gratuitas para socios y socias.» y guarda. Abre las dos entradas: el cambio aparece en ambas.
 
 > Si algo sale mal, usa **Deshacer** (Ctrl + Z) o abre **Revisiones** en la pestaña *Entrada* para volver a una versión anterior.
 
@@ -167,7 +169,7 @@ Prepara una página **Horario y contacto** para la Biblioteca del barrio, constr
 - Para agrupar, selecciona el encabezado y las columnas en la vista de lista con Mayús + clic.
 - El color de fondo está en la pestaña Bloque › Estilos › Color › Fondo.
 - Al crear el patrón, el grupo entero queda dentro; en *Quiénes somos* insértalo con `/horario`.
-- Si cambias el horario en **Mis patrones**, debe cambiar en las dos páginas. Si no ocurre, el patrón no estaba sincronizado.
+- Si cambias el horario en **Patrones del sitio**, debe cambiar en las dos páginas. Si no ocurre, el patrón no estaba sincronizado.
 
 </details>
 
@@ -200,7 +202,7 @@ Prepara una página **Horario y contacto** para la Biblioteca del barrio, constr
 
 ## Fuentes
 
-- Capturas tomadas en WordPress 7.1.5 (Playground) el 4 de diciembre de 2026.
+- Capturas tomadas en Playground en diciembre de 2026: las figuras del insertador y de Patrones del sitio, en WordPress 7.2; el resto, en la 7.1.5.
 - [Documentación de WordPress: WordPress Block Editor](https://wordpress.org/documentation/article/wordpress-block-editor/)
 - [Documentación de WordPress: Synced Patterns (Reusable blocks)](https://wordpress.org/documentation/article/reusable-blocks/)
 - [Directorio de patrones de WordPress.org](https://wordpress.org/patterns/)

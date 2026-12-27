@@ -1,8 +1,10 @@
 # Lección 7: Biblioteca de medios
 
-*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-07.json) · [imágenes de la práctica](../../playground/media/) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -135,7 +137,7 @@ WordPress trae un editor sencillo para retoques rápidos. Ábrelo con **Editar l
 
 Para retoques serios (luz, color, quitar objetos) usa un programa de fotos antes de subir la imagen. El editor de WordPress solo sirve para recortar, girar y reducir.
 
-El bloque Imagen también tiene un botón **Recortar** en su barra de herramientas. Ese recorte afecta solo a esa entrada: crea una copia recortada y deja intacta la imagen de la biblioteca.
+El bloque Imagen también tiene un botón para recortar, **Editar la imagen**, en su barra de herramientas. Ese recorte afecta solo a esa entrada: crea una copia recortada y deja intacta la imagen de la biblioteca.
 
 ## 6. Usar medios en el editor de bloques
 
@@ -269,7 +271,7 @@ Y al insertarlas:
 - Elige la **resolución** Grande para el contenido y Tamaño completo solo cuando la imagen ocupe todo el ancho.
 - No subas la misma imagen dos veces: búscala antes en la biblioteca.
 
-> **Novedad de WordPress 7.2** (8-9 de diciembre de 2026): la pestaña Medios del insertador se rediseña para mostrar las vistas previas en más espacio. Los pasos de esta lección siguen siendo válidos.
+> **Novedad de WordPress 7.2:** la pestaña Medios del insertador muestra directamente un buscador y las vistas previas de tus archivos, y la Galería tiene una segunda variante en cuadrícula. Los pasos de esta lección siguen siendo válidos.
 
 ## 9. Práctica guiada
 

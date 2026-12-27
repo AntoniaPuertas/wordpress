@@ -1,8 +1,10 @@
 # Lección 3: Instalación y primer recorrido por el escritorio
 
-*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -75,7 +77,7 @@ Al panel de administración se entra siempre por la dirección de tu sitio segui
 
 *Figura 3. Pantalla de acceso de WordPress.*
 
-En Playground la sesión ya está iniciada. Para ver esta pantalla, cierra la sesión desde *Hola, admin › Salir*; Playground te mostrará sus datos de prueba para volver a entrar.
+En Playground la sesión ya está iniciada. Para ver esta pantalla, cierra la sesión desde *admin › Salir*; Playground te mostrará sus datos de prueba para volver a entrar.
 
 ## 4. Recorrido por el escritorio
 
@@ -96,13 +98,13 @@ El escritorio es la primera pantalla tras acceder y tiene tres zonas fijas que s
 3. **Ctrl+K:** abre la paleta de comandos para buscar cualquier pantalla o acción escribiendo.
 4. **Comentarios:** el número indica los comentarios pendientes de moderar.
 5. **Añadir:** crea con un clic una entrada, un medio, una página o un usuario.
-6. **Hola, admin:** tu cuenta.
+6. **admin:** tu nombre de usuario, con el menú de tu cuenta.
 
 ![Barra de herramientas](img/05-barra-herramientas.png)
 
 *Figura 5. La barra de herramientas ampliada.*
 
-Al pasar el ratón por *Hola, admin* se abre el menú de usuario: **Editar perfil** (1) y **Salir** (2) para cerrar la sesión.
+Al pasar el ratón por *admin* se abre el menú de usuario: **Editar perfil** (1) y **Salir** (2) para cerrar la sesión.
 
 ![Menú de usuario](img/06-menu-usuario.png)
 
@@ -126,7 +128,7 @@ Cada elemento del menú (1) abre una sección; al pulsarlo se despliega su subme
 | Apariencia | Temas, editor del sitio y fuentes | 9 y 10 |
 | Plugins | Añadir funciones al sitio | 12 |
 | Usuarios | Cuentas y roles | 4 |
-| Herramientas | Importar, exportar y salud del sitio | 13 y 15 |
+| Herramientas | Importar, exportar y salud del sitio | 14 y 16 |
 | Ajustes | Configuración general del sitio | 4 |
 
 ### Los paneles del escritorio
@@ -143,7 +145,7 @@ El área de trabajo del escritorio se organiza en paneles (también llamados *wi
 
 ### Opciones de pantalla
 
-El botón **Opciones de pantalla** (2), arriba a la derecha, despliega un panel (1) con casillas para mostrar u ocultar paneles. Aparece en muchas pantallas y cada usuario tiene su propia configuración.
+El botón **Opciones de pantalla** (2), arriba a la derecha, despliega un panel (1) con casillas para mostrar u ocultar paneles. Aparece en muchas pantallas y cada usuario tiene su propia configuración. En **Ajustes adicionales** puedes impedir que los paneles se muevan por error: desmarca *Permitir reorganizar los elementos de la pantalla*.
 
 ![Opciones de pantalla](img/08-opciones-pantalla.png)
 
@@ -182,7 +184,7 @@ Haz estos pasos en tu sitio de Playground. Tardarás unos 15 minutos.
 - [ ] En el escritorio, abre **Opciones de pantalla** y oculta el panel *Eventos y noticias de WordPress*.
 - [ ] Pulsa **Cerrar menú** y vuelve a abrirlo.
 - [ ] Visita el sitio público desde **Mi sitio › Visitar el sitio** y vuelve al escritorio.
-- [ ] Cierra la sesión con **Hola, admin › Salir** y vuelve a entrar.
+- [ ] Cierra la sesión con **admin › Salir** y vuelve a entrar.
 
 ## 6. Ejercicio
 

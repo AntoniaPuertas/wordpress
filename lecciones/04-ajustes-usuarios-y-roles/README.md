@@ -1,8 +1,10 @@
 # Lección 4: Ajustes básicos, usuarios y roles
 
-*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 

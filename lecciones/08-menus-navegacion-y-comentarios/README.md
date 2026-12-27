@@ -1,8 +1,10 @@
 # Lección 8: Menús, navegación y comentarios
 
-*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 2: Crear contenido · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-08.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -122,7 +124,7 @@ Los ajustes de *cómo se muestra* el menú pertenecen al bloque Navegación de l
 1. La pestaña **Ajustes** (rueda dentada). Las otras dos son la vista de lista del menú y los **Estilos** (colores, tipografía, espacio entre elementos).
 2. **Submenús**: elige si se abren *Al pasar el cursor* o con *Clic*, y si se muestra la flecha. «Clic» funciona mejor en pantallas táctiles.
 3. **Superposición**: decide cuándo se cambia el menú por un botón de tres rayas que abre el menú a pantalla completa. *Móvil* (lo normal) lo hace solo en pantallas pequeñas; *Siempre* lo hace también en el ordenador; *Desactivado* nunca.
-4. **Plantilla de superposición** (nuevo en WordPress 7.1): permite diseñar con bloques el panel que se abre al pulsar el botón del menú.
+4. **Plantilla de superposición** (desde WordPress 7.1): permite diseñar con bloques el panel que se abre al pulsar el botón del menú.
 
 Para comprobar el resultado, cambia la vista previa a móvil:
 
@@ -159,8 +161,8 @@ Los comentarios se activan o cierran **en cada entrada**. En el editor, panel **
 
 *Figura 11. Opciones de comentarios de una entrada.*
 
-1. La fila **Comentarios** indica el estado actual: *Abiertos* o *Cerrados*.
-2. Al pulsarla se abre el panel: **Abiertos** admite comentarios nuevos; **Cerrados** los impide pero deja visibles los que ya hay. *Permitir pingbacks y trackbacks* controla los avisos automáticos que otras webs envían cuando enlazan tu entrada; en un sitio pequeño puedes desactivarlo.
+1. La fila **Comentarios** indica el estado actual: *Abierto* o *Cerrados*.
+2. Al pulsarla se abre el panel: **Abierto** admite comentarios nuevos; **Cerrados** los impide pero deja visibles los que ya hay. *Permitir pingbacks y trackbacks* controla los avisos automáticos que otras webs envían cuando enlazan tu entrada; en un sitio pequeño puedes desactivarlo.
 
 Las entradas nuevas toman el valor por defecto de *Ajustes › Comentarios* (sección 7). Las páginas suelen llevar los comentarios cerrados.
 

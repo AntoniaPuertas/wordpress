@@ -15,6 +15,17 @@
 			"step": "login"
 		},
 		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "wordpress.org/themes",
+				"slug": "twentytwentyfive"
+			},
+			"ifAlreadyInstalled": "overwrite",
+			"options": {
+				"activate": true
+			}
+		},
+		{
 			"step": "setSiteLanguage",
 			"language": "es_ES"
 		},

@@ -1,8 +1,10 @@
 # Lección 10: El editor del sitio: plantillas, partes de plantilla y estilos globales
 
-*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-10.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -148,7 +150,7 @@ Para crear una plantilla personalizada:
 3. Contenido lista las partes que usa.
 4. **Guardar** la crea; aparece el aviso «Plantilla actualizada».
 
-Para aplicarla, abre la página en el editor (Páginas › Contacto). En la pestaña **Página** del panel de ajustes, pulsa el nombre de la plantilla actual y elige **Cambiar plantilla**. Selecciona la tuya y actualiza la página.
+Para aplicarla, abre la página en el editor (Páginas › Contacto). En la pestaña **Página** del panel de ajustes, pulsa la fila **Plantilla**, elige la tuya en la lista desplegable y pulsa **Guardar**.
 
 ## 6. Estilos globales
 
@@ -161,7 +163,7 @@ Los **estilos globales** deciden el aspecto de toda la web: paleta de colores, f
 1. El botón **Estilos** abre y cierra el panel.
 2. **Ver estilos** muestra las variaciones de estilo del tema.
 3. Los ajustes globales: **Tipografía**, **Colores**, **Fondo**, **Sombras** y **Estructura** (anchura del contenido y márgenes).
-4. **Bloques** cambia el estilo de un tipo de bloque en todo el sitio, por ejemplo, todos los botones o todas las citas.
+4. **Bloques y elementos** cambia el estilo de un elemento (los enlaces, los encabezados) o de un tipo de bloque en todo el sitio, por ejemplo, todos los botones o todas las citas.
 5. **Libro de estilos** (el ojo) muestra todos los bloques con el estilo actual; **Revisiones** abre el historial; **Más** (⋮) incluye CSS adicional y Restablecer estilos.
 
 ### Variaciones de estilo
@@ -175,14 +177,15 @@ Una **variación** es un conjunto completo de colores y fuentes preparado por el
 1. **Variaciones de estilo**: al pulsar una, toda la vista previa cambia. La primera es la del tema por defecto.
 2. **Variaciones de color**: cambian solo la paleta y mantienen las fuentes.
 
-### Colores
+### Colores, bloques y elementos
 
-*Figura 12. Estilos › Colores.*
+*Figura 12. Estilos › Colores (izquierda) y Estilos › Bloques y elementos (derecha).*
 
-![Panel de colores](img/07-colores.png)
+![Paneles Colores y Bloques y elementos](img/07-colores.png)
 
 1. **Paleta**: los colores disponibles en todo el sitio. Con **Editar paleta** puedes cambiar los del tema o añadir colores propios.
-2. **Elementos**: el color de Enlace, Leyendas, Botón y Encabezado en toda la web. Cada elemento tiene texto y fondo, y algunos también un estado al pasar el ratón.
+2. **Elementos**: el aspecto de los enlaces, las leyendas y las citas en toda la web. Entra en **Enlace** y pulsa **Color** para cambiar el color de los enlaces; en **Estados** eliges cómo se ven al pasar el ratón.
+3. **Encabezados**: todos a la vez o cada nivel por separado. Más abajo están los controles de formulario y la lista de **Bloques**, donde encontrarás **Botón**.
 
 > **Consejo:** usa colores de la paleta en vez de elegir colores sueltos. Si un día cambias la paleta, todo lo que use esos colores se actualiza solo.
 
@@ -194,7 +197,7 @@ Una **variación** es un conjunto completo de colores y fuentes preparado por el
 
 1. **Conjuntos de fuentes**: parejas de fuentes para títulos y texto preparadas por el tema, como «Literata & Fira Sans» o «Vollkorn & Fira Code».
 2. **Fuentes** instaladas. El icono de ajustes abre la **biblioteca de fuentes**, donde puedes subir fuentes o instalar Google Fonts. Es lo mismo que **Apariencia › Fuentes**.
-3. **Elementos**: fuente, tamaño, interlineado y estilo para Texto, Enlaces, Encabezados, Leyendas y Botones.
+3. **Elementos › Texto**: fuente, tamaño e interlineado del texto general. Los enlaces, los encabezados, las leyendas y los botones se cambian en **Bloques y elementos**.
 
 ### Estilo de bloque y estilo local
 
@@ -203,7 +206,7 @@ Un bloque puede tener estilos a tres niveles. Gana siempre el más concreto:
 | Nivel | Dónde se cambia | A qué afecta |
 | --- | --- | --- |
 | Tema | theme.json del tema (bloque 6) | Valores de partida |
-| Global | Estilos (paleta, tipografía, Bloques) | Todo el sitio |
+| Global | Estilos (paleta, tipografía, Bloques y elementos) | Todo el sitio |
 | Local | Pestaña Estilos del bloque seleccionado | Solo ese bloque |
 
 Si cambias el color de un botón concreto en una entrada, ese botón ya no seguirá los cambios globales. Para un diseño coherente, cambia primero los estilos globales y usa los locales solo para excepciones.
@@ -248,7 +251,7 @@ Abre el sitio de la lección (la Biblioteca al terminar la lección 9, con Twent
 
 10. Abre **Estilos › Ver estilos** y prueba varias variaciones. Quédate con la que más te guste.
 11. En **Tipografía › Conjuntos de fuentes**, elige «Literata & Fira Sans».
-12. En **Colores › Elementos › Enlace**, cambia el color del texto por otro de la paleta.
+12. En **Bloques y elementos › Enlace**, pulsa **Color** y elige otro color de la paleta.
 13. Pulsa **Guardar**. Revisa el panel de guardado y confirma.
 
 **Parte E · Revisiones y restablecer**
@@ -260,14 +263,14 @@ Abre el sitio de la lección (la Biblioteca al terminar la lección 9, con Twent
 
 16. **Añadir plantilla › Plantilla personalizada**, llámala «Página a ancho completo» y pulsa **Crear**.
 17. Elige el patrón **Contenido de respaldo**, borra el bloque Imagen destacada y pulsa **Guardar**.
-18. Ve a **Páginas › Contacto**, ábrela y cambia su plantilla por «Página a ancho completo». Actualiza y visita la página.
+18. Ve a **Páginas › Contacto**, ábrela, pulsa la fila **Plantilla** y elige «Página a ancho completo». Guarda y visita la página.
 
 ## 9. Ejercicio
 
 La Biblioteca quiere renovar su imagen antes de enero. Hazlo solo con el editor del sitio:
 
 1. Aplica una **variación de color** distinta y elige un **conjunto de fuentes** nuevo.
-2. Haz que **todos los botones** del sitio tengan las esquinas redondeadas, desde Estilos › Bloques › Botón.
+2. Haz que **todos los botones** del sitio tengan las esquinas redondeadas, desde Estilos › Bloques y elementos › Botón.
 3. Edita la parte **Pie de página**: cambia el párrafo «Twenty Twenty-Five» por «© 2026 Biblioteca del barrio» y borra los enlaces de ejemplo en inglés del tema.
 4. Crea una plantilla personalizada **«Página sin título»** que no muestre el bloque Título y aplícala a la página Quiénes somos.
 5. Usa **Revisiones** para comprobar que se han guardado tus cambios de estilo.
@@ -276,9 +279,9 @@ La Biblioteca quiere renovar su imagen antes de enero. Hazlo solo con el editor 
 <summary>Ver la solución</summary>
 
 - Estilos › Ver estilos › Variaciones de color. Después, Estilos › Tipografía › Conjuntos de fuentes. Guarda.
-- Estilos › Bloques › busca «Botón» › Diseño o Bordes › Radio. Guarda. El cambio afecta a todos los botones que no tengan un estilo local.
+- Estilos › Bloques y elementos › busca «Botón» › Bordes › Radio. Guarda. El cambio afecta a todos los botones que no tengan un estilo local.
 - Patrones › Pie de página › Pie de página (o en una plantilla, selecciona el pie y pulsa Editar original). Edita el párrafo; en la Vista de lista, selecciona los bloques Navegación de ejemplo y elimínalos. Guarda.
-- Plantillas › Añadir plantilla › Plantilla personalizada › «Página sin título» › Contenido de respaldo. Borra el bloque Título y guarda. En Páginas › Quiénes somos › pestaña Página › plantilla › Cambiar plantilla.
+- Plantillas › Añadir plantilla › Plantilla personalizada › «Página sin título» › Contenido de respaldo. Borra el bloque Título y guarda. En Páginas › Quiénes somos › pestaña Página › fila Plantilla › «Página sin título».
 - Estilos › Revisiones: verás una revisión por cada vez que guardaste estilos.
 
 </details>

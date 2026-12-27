@@ -1,8 +1,10 @@
 # Lección 15: Rendimiento y SEO básico
 
-*Tutorial de WordPress · Bloque 4: Administración · Versión de referencia: WordPress 7.1 (la 7.2 sale el 8 de diciembre de 2026), Yoast SEO 29 y Performance Lab 4.2*
+*Tutorial de WordPress · Bloque 4: Administración · Versión de referencia: WordPress 7.2, Yoast SEO 29 y Performance Lab 4.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-15.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 

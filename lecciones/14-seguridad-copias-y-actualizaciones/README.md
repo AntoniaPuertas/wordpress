@@ -1,8 +1,10 @@
 # Lección 14: Seguridad, copias de seguridad y actualizaciones
 
-*Tutorial de WordPress · Bloque 4: Administración · Versión de referencia: WordPress 7.1 (la 7.2 sale el 8 de diciembre de 2026), UpdraftPlus 1.26 y Two Factor 0.17*
+*Tutorial de WordPress · Bloque 4: Administración · Versión de referencia: WordPress 7.2, UpdraftPlus 1.26 y Two Factor 0.17*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-14.json) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -53,7 +55,7 @@ WordPress avisa de las actualizaciones con un número junto a **Escritorio › A
 
 ### Tipos de versión del núcleo
 
-- **Mayores** (7.1 → 7.2): funciones nuevas, tres al año aproximadamente. La 7.2 se publica el 8 de diciembre de 2026.
+- **Mayores** (7.1 → 7.2): funciones nuevas, tres al año aproximadamente. La 7.2 se publicó el 8 de diciembre de 2026.
 - **De mantenimiento y seguridad** (7.1.4 → 7.1.5): corrigen fallos. WordPress las instala **solo**, salvo que lo desactives.
 
 ### Actualizaciones automáticas de plugins y temas

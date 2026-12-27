@@ -1,7 +1,7 @@
 # Temario del curso
 
 **Público:** alumnos sin conocimientos previos.
-**Versión de referencia:** WordPress 7.1 (comprobada el 4 de diciembre de 2026). Cuando salga WordPress 7.2 se revisarán las capturas afectadas.
+**Versión de referencia:** WordPress 7.2 «Vince», publicada el 8 de diciembre de 2026. Las lecciones 1 a 17 se escribieron con la 7.1 y se revisaron para la 7.2 el 27 de diciembre de 2026.
 **Requisitos de servidor recomendados:** PHP 8.4 o superior; MySQL 8.4 o MariaDB 10.11 o superior.
 
 ## Estructura de cada lección

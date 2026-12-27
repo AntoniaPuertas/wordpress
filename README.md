@@ -8,7 +8,7 @@ Cada lección tiene tres materiales:
 - **Presentación (PDF)**: las diapositivas que se usan en clase.
 - **Chuleta (PDF)**: un resumen de una página A4 para imprimir.
 
-**Versión de referencia:** WordPress 7.1 (capturas tomadas en WordPress 7.1.5, en diciembre de 2026). Desde la lección 18, WordPress 7.2 «Vince», publicada el 8 de diciembre de 2026.
+**Versión de referencia:** WordPress 7.2 «Vince», publicada el 8 de diciembre de 2026. Las lecciones 3 a 17 conservan algunas capturas de la 7.1.5, con los iconos anteriores.
 
 ## Cómo seguir el curso
 

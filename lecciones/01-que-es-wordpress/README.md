@@ -1,6 +1,6 @@
 # Lección 1: Qué es WordPress
 
-*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [índice del curso](../../README.md)
 
@@ -26,7 +26,7 @@ Un **CMS** (sistema de gestión de contenidos) es un programa que permite crear 
 | Nacimiento | 2003, creado por Mike Little y Matt Mullenweg a partir de otro programa, b2/cafelog |
 | Licencia | Software libre: GPL versión 2 o posterior |
 | Quién lo desarrolla | Una comunidad mundial de voluntarios y empresas |
-| Versión actual | 7.1 (la 7.2 se presenta el 8 de diciembre de 2026) |
+| Versión actual | 7.2 «Vince», publicada el 8 de diciembre de 2026 |
 | Precio del programa | Gratis |
 
 **Las cuatro libertades del software libre:** puedes usar WordPress para lo que quieras, estudiar cómo funciona y modificarlo, compartir copias y compartir tus versiones modificadas.
@@ -83,8 +83,8 @@ Un sitio WordPress se construye combinando cuatro piezas. Las verás todas en el
 
 | Pieza | Qué hace | Ejemplo | Se ve en |
 | --- | --- | --- | --- |
-| Núcleo | El programa base: usuarios, contenido, panel | WordPress 7.1 | Lecciones 3 y 4 |
-| Tema | Decide el aspecto del sitio | Twenty Twenty-Five | Bloques 3 y 6 |
+| Núcleo | El programa base: usuarios, contenido, panel | WordPress 7.2 | Lecciones 3 y 4 |
+| Tema | Decide el aspecto del sitio | Ipsum, Twenty Twenty-Five | Bloques 3 y 6 |
 | Plugin | Añade funciones nuevas | WooCommerce, para vender | Bloques 4 y 7 |
 | Bloque | Cada elemento de contenido: párrafo, imagen, botón | Párrafo, Imagen | Bloque 2 |
 

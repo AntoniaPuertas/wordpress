@@ -1,6 +1,6 @@
 # Lección 2: Entornos de trabajo
 
-*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 1: Fundamentos · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [índice del curso](../../README.md)
 

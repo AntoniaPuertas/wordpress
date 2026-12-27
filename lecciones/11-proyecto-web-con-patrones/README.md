@@ -1,8 +1,10 @@
 # Lección 11: Proyecto: una web completa con patrones
 
-*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.1*
+*Tutorial de WordPress · Bloque 3: Diseñar sin código · Versión de referencia: WordPress 7.2*
 
 > **Materiales:** [presentación (PDF)](presentacion.pdf) · [chuleta para imprimir (PDF)](chuleta.pdf) · [sitio de práctica en Playground](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-11.json) · [solución en Playground](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/AntoniaPuertas/wordpress/main/playground/leccion-11-solucion.json&url=/) · [índice del curso](../../README.md)
+
+> **Capturas:** algunas son de WordPress 7.1. En la 7.2 cambian los iconos y algún detalle, pero los pasos en WordPress son los mismos.
 
 ## Objetivos
 
@@ -48,7 +50,7 @@ Los patrones están en el **insertador** (el botón **+** azul), en la pestaña 
 
 1. La pestaña **Patrones**.
 2. El **buscador**: escribe «servicios» o «contacto» para encontrar un patrón rápido.
-3. **Mis patrones**: los que has creado tú (lección 6).
+3. **Patrones del sitio**: los que has creado tú (lección 6).
 4. Las categorías del tema, como **Páginas**, **Banners**, Llamada a la acción o Servicios.
 
 *Figura 3. La categoría Páginas: diseños de página completa.*
@@ -106,7 +108,7 @@ Más de la mitad de las visitas llegan desde el móvil. Los patrones de un buen 
 2. En móvil, la imagen y el texto se colocan uno debajo del otro, y las tres columnas de servicios también.
 3. Puedes arrastrar los tiradores laterales para probar anchos intermedios.
 
-En el mismo menú, **Previsualizar en nueva pestaña** abre la página como la verá el público.
+En el mismo menú, **Vista previa** abre la página como la verá el público.
 
 ## 5. Elegir la portada del sitio
 
@@ -193,7 +195,7 @@ Completa la web de la Biblioteca:
 - Portada › insertador › Patrones › **Llamada a la acción**: elige uno con encabezado, texto y botón; cambia los textos y enlaza el botón con Contacto.
 - Páginas › Quiénes somos › borra el contenido (o déjalo y añade debajo) › Patrones › **Acerca de**. Adapta textos e imagen y pulsa **Actualizar**.
 - Igual con Contacto y la categoría **Contacto**. Usa datos inventados, como «Calle del Libro, 12» y «biblioteca@example.com».
-- En el editor de la página Inicio › pestaña **Página** › **Plantilla** › Cambiar plantilla › «Página sin título». Si no la tienes, créala en Apariencia › Editor › Plantillas (lección 10).
+- En el editor de la página Inicio › pestaña **Página** › fila **Plantilla** › «Página sin título». Si no la tienes, créala en Apariencia › Editor › Plantillas (lección 10).
 - Apariencia › Editor › Navegación › Menú principal › añade un enlace a la página Noticias. Después revisa la lista punto por punto.
 
 </details>
